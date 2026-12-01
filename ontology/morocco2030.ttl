@@ -1,0 +1,1140 @@
+@prefix mt:     <http://example.org/morocco2030/ontology#> .
+@prefix voc:    <http://example.org/morocco2030/vocab/> .
+@prefix region: <http://example.org/morocco2030/resource/region/> .
+@prefix city:   <http://example.org/morocco2030/resource/city/> .
+@prefix monument: <http://example.org/morocco2030/resource/monument/> .
+@prefix site:   <http://example.org/morocco2030/resource/site/> .
+@prefix event:  <http://example.org/morocco2030/resource/event/> .
+@prefix dt:     <https://www.datatourisme.fr/ontology/core#> .
+@prefix schema: <http://schema.org/> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+
+
+<http://example.org/morocco2030/ontology> a owl:Ontology ;
+    rdfs:label "Morocco 2030 Semantic Tourism — ontologie du tourisme marocain"@fr ,
+               "Morocco 2030 Semantic Tourism — Moroccan tourism ontology"@en ,
+               "السياحة المغربية الدلالية — أنطولوجيا السياحة في المغرب"@ar ;
+    rdfs:comment "Ontologie du tourisme marocain : territoires (régions, villes, médinas), patrimoine (kasbahs, ksour, médersas, zaouïas), hébergement (riads), gastronomie, artisanat, bien-être (hammams), nature, événements (moussems, festivals) et provenance des données. Réutilise schema.org et s'aligne sur l'ontologie DATAtourisme 3.2.2."@fr ,
+                 "Ontology of Moroccan tourism: territories, heritage, accommodation, gastronomy, crafts, wellness, nature, events and data provenance. Reuses schema.org and aligns with the DATAtourisme 3.2.2 ontology."@en ;
+    owl:versionInfo "2.0" .
+
+dct:creator a owl:AnnotationProperty .
+
+
+#################################################################
+# 1. TERRITOIRES
+#################################################################
+
+mt:Destination a owl:Class ;
+    rdfs:subClassOf schema:Place ;
+    rdfs:label "Destination"@fr , "Destination"@en , "وجهة سياحية"@ar ;
+    rdfs:comment "Zone géographique pouvant être présentée comme destination : région, province, ville ou village."@fr , "Geographic area that can be presented as a destination: region, province, city or village."@en .
+
+mt:Region a owl:Class ;
+    rdfs:subClassOf mt:Destination , schema:AdministrativeArea ;
+    rdfs:label "Région"@fr , "Region"@en , "جهة"@ar ;
+    rdfs:comment "L'une des 12 régions administratives du Maroc (découpage de 2015)."@fr , "One of Morocco's 12 administrative regions (2015 reform)."@en .
+
+mt:Province a owl:Class ;
+    rdfs:subClassOf mt:Destination , schema:AdministrativeArea ;
+    rdfs:label "Province"@fr , "Province"@en , "إقليم"@ar ;
+    rdfs:comment "Subdivision administrative d'une région (province ou préfecture)."@fr , "Administrative subdivision of a region (province or prefecture)."@en .
+
+mt:City a owl:Class ;
+    rdfs:subClassOf mt:Destination , schema:City ;
+    rdfs:label "Ville"@fr , "City"@en , "مدينة"@ar ;
+    rdfs:comment "Ville marocaine."@fr , "Moroccan city."@en .
+
+mt:Village a owl:Class ;
+    rdfs:subClassOf mt:Destination ;
+    rdfs:label "Village"@fr , "Village"@en , "قرية"@ar ;
+    rdfs:comment "Village, douar ou petite localité rurale."@fr , "Village, douar or small rural locality."@en .
+
+
+#################################################################
+# 2. LIEUX TOURISTIQUES — RACINES
+#################################################################
+
+mt:TourismPlace a owl:Class ;
+    rdfs:subClassOf schema:Place , dt:PointOfInterest ;
+    rdfs:label "Lieu touristique"@fr , "Tourism place"@en , "مكان سياحي"@ar ;
+    rdfs:comment "Racine de tous les lieux utiles à un visiteur (site, hébergement, restauration, transport, équipement sportif). Aligné sur le point d'intérêt DATAtourisme."@fr , "Root of all places useful to a visitor (site, accommodation, food, transport, sports venue). Aligned with the DATAtourisme point of interest."@en .
+
+mt:TouristSite a owl:Class ;
+    rdfs:subClassOf mt:TourismPlace , schema:TouristAttraction ;
+    rdfs:label "Site touristique"@fr , "Tourist site"@en , "موقع سياحي"@ar ;
+    rdfs:comment "Lieu que l'on visite pour lui-même (attraction)."@fr , "Place visited for its own sake (attraction)."@en .
+
+
+#################################################################
+# 3. PATRIMOINE
+#################################################################
+
+mt:HeritageSite a owl:Class ;
+    rdfs:subClassOf mt:TouristSite , dt:CulturalSite ;
+    rdfs:label "Site patrimonial"@fr , "Heritage site"@en , "موقع تراثي"@ar ;
+    rdfs:comment "Site du patrimoine bâti, urbain, religieux ou archéologique."@fr , "Site of built, urban, religious or archaeological heritage."@en .
+
+mt:Monument a owl:Class ;
+    rdfs:subClassOf mt:HeritageSite , schema:LandmarksOrHistoricalBuildings ;
+    rdfs:label "Monument"@fr , "Monument"@en , "معلمة تاريخية"@ar ;
+    rdfs:comment "Édifice ou ouvrage historique remarquable."@fr , "Remarkable historic building or structure."@en .
+
+mt:HistoricGate a owl:Class ;
+    rdfs:subClassOf mt:Monument ;
+    rdfs:label "Porte historique (bab)"@fr , "Historic gate (bab)"@en , "باب تاريخي"@ar ;
+    rdfs:comment "Porte monumentale d'une ville, d'une médina ou d'une kasbah."@fr , "Monumental gate of a city, medina or kasbah."@en .
+
+mt:Palace a owl:Class ;
+    rdfs:subClassOf mt:Monument , dt:Palace ;
+    rdfs:label "Palais"@fr , "Palace"@en , "قصر"@ar ;
+    rdfs:comment "Palais historique ou royal."@fr , "Historic or royal palace."@en .
+
+mt:Fortification a owl:Class ;
+    rdfs:subClassOf mt:Monument , dt:RemarkableBuilding ;
+    rdfs:label "Ouvrage fortifié"@fr , "Fortification"@en , "موقع محصّن"@ar ;
+    rdfs:comment "Ouvrage défensif : kasbah, ksar, remparts."@fr , "Defensive structure: kasbah, ksar, city walls."@en .
+
+mt:Kasbah a owl:Class ;
+    rdfs:subClassOf mt:Fortification ;
+    rdfs:label "Kasbah"@fr , "Kasbah"@en , "قصبة"@ar ;
+    rdfs:comment "Citadelle ou forteresse, historiquement siège d'un gouverneur ou d'un chef local."@fr , "Citadel or fortress, historically the seat of a governor or local chief."@en .
+
+mt:Ksar a owl:Class ;
+    rdfs:subClassOf mt:Fortification ;
+    rdfs:label "Ksar"@fr , "Ksar (fortified village)"@en , "قصر (قرية محصّنة)"@ar ;
+    rdfs:comment "Village fortifié traditionnel, généralement en pisé, typique des oasis du Sud et de l'Atlas."@fr , "Traditional fortified village, usually of rammed earth, typical of the southern oases and the Atlas."@en .
+
+mt:CityWall a owl:Class ;
+    rdfs:subClassOf mt:Fortification ;
+    rdfs:label "Remparts"@fr , "City walls"@en , "أسوار المدينة"@ar ;
+    rdfs:comment "Enceinte défensive d'une ville ou d'une médina."@fr , "Defensive wall of a city or medina."@en .
+
+mt:Fondouk a owl:Class ;
+    rdfs:subClassOf mt:Monument ;
+    rdfs:label "Fondouk"@fr , "Fondouk (historic caravanserai)"@en , "فندق (خان تقليدي)"@ar ;
+    rdfs:comment "Ancien caravansérail urbain : auberge pour marchands et entrepôt organisés autour d'une cour."@fr , "Former urban caravanserai: inn and warehouse for merchants arranged around a courtyard."@en .
+
+mt:Madrasa a owl:Class ;
+    rdfs:subClassOf mt:HeritageSite ;
+    rdfs:label "Médersa"@fr , "Madrasa"@en , "مدرسة عتيقة"@ar ;
+    rdfs:comment "Collège historique d'enseignement islamique, souvent remarquable par son décor (zellige, bois sculpté, stuc)."@fr , "Historic Islamic college, often notable for its decoration (zellige, carved wood, stucco)."@en .
+
+mt:Medina a owl:Class ;
+    rdfs:subClassOf mt:HeritageSite , dt:CityHeritage ;
+    rdfs:label "Médina"@fr , "Medina"@en , "المدينة العتيقة"@ar ;
+    rdfs:comment "Quartier historique d'une ville marocaine, généralement fortifié, avec souks, mosquées et fondouks."@fr , "Historic quarter of a Moroccan city, usually walled, with souks, mosques and fondouks."@en .
+
+mt:Mellah a owl:Class ;
+    rdfs:subClassOf mt:HeritageSite ;
+    rdfs:label "Mellah"@fr , "Mellah (historic Jewish quarter)"@en , "الملاح"@ar ;
+    rdfs:comment "Ancien quartier juif historique d'une ville marocaine."@fr , "Historic Jewish quarter of a Moroccan city."@en .
+
+mt:ReligiousSite a owl:Class ;
+    rdfs:subClassOf mt:HeritageSite , dt:ReligiousSite ;
+    rdfs:label "Site religieux"@fr , "Religious site"@en , "موقع ديني"@ar ;
+    rdfs:comment "Lieu de culte ou de pèlerinage ayant une valeur patrimoniale."@fr , "Place of worship or pilgrimage with heritage value."@en .
+
+mt:Mosque a owl:Class ;
+    rdfs:subClassOf mt:ReligiousSite , dt:Mosque ;
+    rdfs:label "Mosquée"@fr , "Mosque"@en , "مسجد"@ar ;
+    rdfs:comment "Lieu de culte musulman. Les règles de visite varient : à vérifier avant de proposer une visite."@fr , "Muslim place of worship. Visiting rules vary: check before suggesting a visit."@en .
+
+mt:Zaouia a owl:Class ;
+    rdfs:subClassOf mt:ReligiousSite ;
+    rdfs:label "Zaouïa"@fr , "Zawiya"@en , "زاوية"@ar ;
+    rdfs:comment "Lieu rattaché à une confrérie soufie, souvent avec sanctuaire, école et lieu d'accueil."@fr , "Site attached to a Sufi brotherhood, often with a shrine, school and guest quarters."@en .
+
+mt:Mausoleum a owl:Class ;
+    rdfs:subClassOf mt:ReligiousSite ;
+    rdfs:label "Mausolée"@fr , "Mausoleum / shrine"@en , "ضريح"@ar ;
+    rdfs:comment "Tombeau d'un saint, d'un souverain ou d'une personnalité, lieu de visite ou de pèlerinage."@fr , "Tomb of a saint, ruler or notable figure, a place of visit or pilgrimage."@en .
+
+mt:Synagogue a owl:Class ;
+    rdfs:subClassOf mt:ReligiousSite ;
+    rdfs:label "Synagogue"@fr , "Synagogue"@en , "كنيس"@ar ;
+    rdfs:comment "Lieu de culte juif, témoin du patrimoine judéo-marocain."@fr , "Jewish place of worship, witness of Moroccan-Jewish heritage."@en .
+
+mt:ArchaeologicalSite a owl:Class ;
+    rdfs:subClassOf mt:HeritageSite , dt:ArcheologicalSite ;
+    rdfs:label "Site archéologique"@fr , "Archaeological site"@en , "موقع أثري"@ar ;
+    rdfs:comment "Site de vestiges antiques ou préhistoriques."@fr , "Site of ancient or prehistoric remains."@en .
+
+mt:Museum a owl:Class ;
+    rdfs:subClassOf mt:TouristSite , schema:Museum , dt:Museum ;
+    rdfs:label "Musée"@fr , "Museum"@en , "متحف"@ar ;
+    rdfs:comment "Institution qui présente des collections au public."@fr , "Institution presenting collections to the public."@en .
+
+
+#################################################################
+# 4. ESPACES PUBLICS, SOUKS ET ARTISANAT
+#################################################################
+
+mt:PublicSquare a owl:Class ;
+    rdfs:subClassOf mt:TouristSite ;
+    rdfs:label "Place publique"@fr , "Public square"@en , "ساحة عمومية"@ar ;
+    rdfs:comment "Place animée ou historique (place de médina, grande place)."@fr , "Lively or historic square (medina square, main plaza)."@en .
+
+mt:Garden a owl:Class ;
+    rdfs:subClassOf mt:TouristSite , schema:Park ;
+    rdfs:label "Jardin"@fr , "Garden"@en , "حديقة"@ar ;
+    rdfs:comment "Jardin ou parc (jardin andalou, botanique, de riad ouvert au public…)."@fr , "Garden or park (Andalusian, botanical, publicly open riad garden…)."@en .
+
+mt:Souk a owl:Class ;
+    rdfs:subClassOf mt:TouristSite ;
+    rdfs:label "Souk"@fr , "Souk (traditional market)"@en , "سوق"@ar ;
+    rdfs:comment "Marché traditionnel, souvent organisé par corps de métier. Proche de dt:Market, qui modélise le marché comme événement."@fr , "Traditional market, often organised by trade. Close to dt:Market, which models a market as an event."@en .
+
+mt:CraftPlace a owl:Class ;
+    rdfs:subClassOf mt:TouristSite ;
+    rdfs:label "Lieu d'artisanat"@fr , "Craft place"@en , "مكان للصناعة التقليدية"@ar ;
+    rdfs:comment "Lieu où l'on fabrique, expose ou vend de l'artisanat traditionnel."@fr , "Place where traditional crafts are made, shown or sold."@en .
+
+mt:ArtisanWorkshop a owl:Class ;
+    rdfs:subClassOf mt:CraftPlace ;
+    rdfs:label "Atelier d'artisan"@fr , "Artisan workshop"@en , "ورشة صناعة تقليدية"@ar ;
+    rdfs:comment "Atelier d'un artisan (zellige, bois, cuivre, poterie…)."@fr , "Workshop of an artisan (zellige, wood, copper, pottery…)."@en .
+
+mt:Tannery a owl:Class ;
+    rdfs:subClassOf mt:CraftPlace ;
+    rdfs:label "Tannerie traditionnelle"@fr , "Traditional tannery"@en , "دباغة تقليدية"@ar ;
+    rdfs:comment "Tannerie à ciel ouvert où le cuir est traité selon des méthodes traditionnelles."@fr , "Open-air tannery where leather is processed by traditional methods."@en .
+
+mt:Cooperative a owl:Class ;
+    rdfs:subClassOf mt:CraftPlace ;
+    rdfs:label "Coopérative artisanale"@fr , "Craft cooperative"@en , "تعاونية للصناعة التقليدية"@ar ;
+    rdfs:comment "Coopérative regroupant des artisans et ouverte aux visiteurs."@fr , "Cooperative of artisans open to visitors."@en .
+
+mt:ArganCooperative a owl:Class ;
+    rdfs:subClassOf mt:Cooperative ;
+    rdfs:label "Coopérative d'argan"@fr , "Argan cooperative"@en , "تعاونية الأركان"@ar ;
+    rdfs:comment "Coopérative qui produit de l'huile d'argan, arbre emblématique du Sud-Ouest marocain."@fr , "Cooperative producing argan oil, from the emblematic tree of south-western Morocco."@en .
+
+
+#################################################################
+# 5. BIEN-ÊTRE
+#################################################################
+
+mt:WellnessPlace a owl:Class ;
+    rdfs:subClassOf mt:TouristSite ;
+    rdfs:label "Lieu de bien-être"@fr , "Wellness place"@en , "مكان للعناية والاسترخاء"@ar ;
+    rdfs:comment "Lieu de soins du corps et de détente."@fr , "Place for body care and relaxation."@en .
+
+mt:Hammam a owl:Class ;
+    rdfs:subClassOf mt:WellnessPlace , dt:Hammam ;
+    rdfs:label "Hammam"@fr , "Hammam (traditional steam bath)"@en , "حمّام تقليدي"@ar ;
+    rdfs:comment "Bain de vapeur traditionnel avec gommage (savon noir, gant kessa) ; lieu de bien-être et de vie sociale."@fr , "Traditional steam bath with scrub (black soap, kessa glove); a place of wellbeing and social life."@en .
+
+mt:Spa a owl:Class ;
+    rdfs:subClassOf mt:WellnessPlace , dt:Spa ;
+    rdfs:label "Spa"@fr , "Spa"@en , "سبا"@ar ;
+    rdfs:comment "Établissement de soins et de détente moderne."@fr , "Modern care and relaxation facility."@en .
+
+
+#################################################################
+# 6. NATURE
+#################################################################
+
+mt:NaturalSite a owl:Class ;
+    rdfs:subClassOf mt:TouristSite , dt:NaturalHeritage ;
+    rdfs:label "Site naturel"@fr , "Natural site"@en , "موقع طبيعي"@ar ;
+    rdfs:comment "Site naturel remarquable."@fr , "Remarkable natural site."@en .
+
+mt:Beach a owl:Class ;
+    rdfs:subClassOf mt:NaturalSite , dt:Beach ;
+    rdfs:label "Plage"@fr , "Beach"@en , "شاطئ"@ar ;
+    rdfs:comment "Plage."@fr , "Beach."@en .
+
+mt:Waterfall a owl:Class ;
+    rdfs:subClassOf mt:NaturalSite , dt:Waterfall ;
+    rdfs:label "Cascade"@fr , "Waterfall"@en , "شلّال"@ar ;
+    rdfs:comment "Chute d'eau."@fr , "Waterfall."@en .
+
+mt:Mountain a owl:Class ;
+    rdfs:subClassOf mt:NaturalSite , dt:Mountain ;
+    rdfs:label "Montagne"@fr , "Mountain"@en , "جبل"@ar ;
+    rdfs:comment "Sommet ou massif montagneux."@fr , "Summit or mountain range."@en .
+
+mt:Oasis a owl:Class ;
+    rdfs:subClassOf mt:NaturalSite ;
+    rdfs:label "Oasis"@fr , "Oasis"@en , "واحة"@ar ;
+    rdfs:comment "Palmeraie et zone cultivée en milieu aride."@fr , "Palm grove and cultivated area in an arid setting."@en .
+
+mt:Dunes a owl:Class ;
+    rdfs:subClassOf mt:NaturalSite ;
+    rdfs:label "Désert et dunes"@fr , "Desert and dunes"@en , "صحراء وكثبان رملية"@ar ;
+    rdfs:comment "Erg, dunes ou paysage désertique."@fr , "Erg, dunes or desert landscape."@en .
+
+mt:Gorge a owl:Class ;
+    rdfs:subClassOf mt:NaturalSite ;
+    rdfs:label "Gorges"@fr , "Gorge"@en , "مضيق"@ar ;
+    rdfs:comment "Gorges ou canyon."@fr , "Gorge or canyon."@en .
+
+mt:Lake a owl:Class ;
+    rdfs:subClassOf mt:NaturalSite ;
+    rdfs:label "Lac"@fr , "Lake"@en , "بحيرة"@ar ;
+    rdfs:comment "Lac naturel ou de montagne."@fr , "Natural or mountain lake."@en .
+
+mt:NationalPark a owl:Class ;
+    rdfs:subClassOf mt:NaturalSite ;
+    rdfs:label "Parc national"@fr , "National park"@en , "منتزه وطني"@ar ;
+    rdfs:comment "Espace naturel protégé."@fr , "Protected natural area."@en .
+
+
+#################################################################
+# 7. SPORT
+#################################################################
+
+mt:SportsVenue a owl:Class ;
+    rdfs:subClassOf mt:TourismPlace , schema:SportsActivityLocation ;
+    rdfs:label "Équipement sportif"@fr , "Sports venue"@en , "منشأة رياضية"@ar ;
+    rdfs:comment "Stade, golf ou autre lieu de pratique sportive."@fr , "Stadium, golf course or other sports venue."@en .
+
+mt:Stadium a owl:Class ;
+    rdfs:subClassOf mt:SportsVenue , schema:StadiumOrArena , dt:Stadium ;
+    rdfs:label "Stade"@fr , "Stadium"@en , "ملعب"@ar ;
+    rdfs:comment "Stade ou enceinte sportive. Son rôle dans la Coupe du monde 2030 doit être confirmé par une source officielle avant publication."@fr , "Stadium or arena. Its role in the 2030 World Cup must be confirmed by an official source before publication."@en .
+
+mt:GolfCourse a owl:Class ;
+    rdfs:subClassOf mt:SportsVenue , schema:GolfCourse ;
+    rdfs:label "Terrain de golf"@fr , "Golf course"@en , "ملعب الغولف"@ar ;
+    rdfs:comment "Terrain de golf."@fr , "Golf course."@en .
+
+
+#################################################################
+# 8. HÉBERGEMENT
+#################################################################
+
+mt:Accommodation a owl:Class ;
+    rdfs:subClassOf mt:TourismPlace , schema:LodgingBusiness , dt:Accommodation ;
+    rdfs:label "Hébergement"@fr , "Accommodation"@en , "إيواء سياحي"@ar ;
+    rdfs:comment "Tout lieu où un visiteur peut dormir."@fr , "Any place where a visitor can stay overnight."@en .
+
+mt:Hotel a owl:Class ;
+    rdfs:subClassOf mt:Accommodation , schema:Hotel , dt:Hotel ;
+    rdfs:label "Hôtel"@fr , "Hotel"@en , "فندق"@ar ;
+    rdfs:comment "Hôtel."@fr , "Hotel."@en .
+
+mt:GuestHouse a owl:Class ;
+    rdfs:subClassOf mt:Accommodation , dt:Guesthouse ;
+    rdfs:label "Maison d'hôtes"@fr , "Guesthouse"@en , "دار الضيافة"@ar ;
+    rdfs:comment "Maison d'hôtes."@fr , "Guesthouse."@en .
+
+mt:Riad a owl:Class ;
+    rdfs:subClassOf mt:GuestHouse ;
+    rdfs:label "Riad"@fr , "Riad (traditional courtyard house)"@en , "رياض"@ar ;
+    rdfs:comment "Maison traditionnelle à patio intérieur, souvent avec jardin ou fontaine, transformée en hébergement."@fr , "Traditional house with an inner courtyard, often with garden or fountain, turned into accommodation."@en .
+
+mt:KasbahHotel a owl:Class ;
+    rdfs:subClassOf mt:Accommodation ;
+    rdfs:label "Hôtel-kasbah"@fr , "Kasbah hotel"@en , "فندق في قصبة"@ar ;
+    rdfs:comment "Hébergement installé dans une kasbah ou un bâtiment de style kasbah."@fr , "Accommodation set in a kasbah or a kasbah-style building."@en .
+
+mt:DesertCamp a owl:Class ;
+    rdfs:subClassOf mt:Accommodation ;
+    rdfs:label "Bivouac désertique"@fr , "Desert camp"@en , "مخيم صحراوي"@ar ;
+    rdfs:comment "Camp de tentes dans le désert."@fr , "Tent camp in the desert."@en .
+
+mt:Campsite a owl:Class ;
+    rdfs:subClassOf mt:Accommodation , dt:CampingAndCaravanning ;
+    rdfs:label "Camping"@fr , "Campsite"@en , "مخيم"@ar ;
+    rdfs:comment "Terrain de camping."@fr , "Campsite."@en .
+
+mt:Hostel a owl:Class ;
+    rdfs:subClassOf mt:Accommodation , schema:Hostel ;
+    rdfs:label "Auberge de jeunesse"@fr , "Hostel"@en , "نزل للشباب"@ar ;
+    rdfs:comment "Auberge de jeunesse."@fr , "Youth hostel."@en .
+
+
+#################################################################
+# 9. GASTRONOMIE
+#################################################################
+
+mt:FoodPlace a owl:Class ;
+    rdfs:subClassOf mt:TourismPlace , schema:FoodEstablishment , dt:FoodEstablishment ;
+    rdfs:label "Lieu de restauration"@fr , "Food place"@en , "مكان للأكل"@ar ;
+    rdfs:comment "Tout lieu où l'on mange ou boit."@fr , "Any place to eat or drink."@en .
+
+mt:Restaurant a owl:Class ;
+    rdfs:subClassOf mt:FoodPlace , schema:Restaurant , dt:Restaurant ;
+    rdfs:label "Restaurant"@fr , "Restaurant"@en , "مطعم"@ar ;
+    rdfs:comment "Restaurant."@fr , "Restaurant."@en .
+
+mt:TraditionalCafe a owl:Class ;
+    rdfs:subClassOf mt:FoodPlace , schema:CafeOrCoffeeShop ;
+    rdfs:label "Café traditionnel"@fr , "Traditional café"@en , "مقهى تقليدي"@ar ;
+    rdfs:comment "Café où l'on sert surtout le thé à la menthe et le café."@fr , "Café serving mainly mint tea and coffee."@en .
+
+mt:StreetFoodStall a owl:Class ;
+    rdfs:subClassOf mt:FoodPlace ;
+    rdfs:label "Stand de cuisine de rue"@fr , "Street food stall"@en , "محل مأكولات الشارع"@ar ;
+    rdfs:comment "Étal ou échoppe de cuisine de rue (sfenj, maakouda, brochettes…)."@fr , "Street food stall or shop (sfenj, maakouda, skewers…)."@en .
+
+mt:PastryShop a owl:Class ;
+    rdfs:subClassOf mt:FoodPlace , schema:Bakery ;
+    rdfs:label "Pâtisserie traditionnelle"@fr , "Traditional pastry shop"@en , "محل حلويات تقليدية"@ar ;
+    rdfs:comment "Pâtisserie marocaine (chebakia, cornes de gazelle…)."@fr , "Moroccan pastry shop (chebakia, gazelle horns…)."@en .
+
+
+#################################################################
+# 10. TRANSPORT
+#################################################################
+
+mt:TransportHub a owl:Class ;
+    rdfs:subClassOf mt:TourismPlace ;
+    rdfs:label "Nœud de transport"@fr , "Transport hub"@en , "محطة نقل"@ar ;
+    rdfs:comment "Lieu d'arrivée ou de correspondance."@fr , "Arrival or interchange point."@en .
+
+mt:TrainStation a owl:Class ;
+    rdfs:subClassOf mt:TransportHub , schema:TrainStation ;
+    rdfs:label "Gare ferroviaire"@fr , "Train station"@en , "محطة القطار"@ar ;
+    rdfs:comment "Gare de train."@fr , "Train station."@en .
+
+mt:Airport a owl:Class ;
+    rdfs:subClassOf mt:TransportHub , schema:Airport ;
+    rdfs:label "Aéroport"@fr , "Airport"@en , "مطار"@ar ;
+    rdfs:comment "Aéroport."@fr , "Airport."@en .
+
+mt:BusStation a owl:Class ;
+    rdfs:subClassOf mt:TransportHub , schema:BusStation ;
+    rdfs:label "Gare routière"@fr , "Bus station"@en , "محطة الحافلات"@ar ;
+    rdfs:comment "Gare routière."@fr , "Bus station."@en .
+
+mt:Port a owl:Class ;
+    rdfs:subClassOf mt:TransportHub ;
+    rdfs:label "Port"@fr , "Port"@en , "ميناء"@ar ;
+    rdfs:comment "Port maritime."@fr , "Seaport."@en .
+
+
+#################################################################
+# 11. ÉVÉNEMENTS ET CIRCUITS
+#################################################################
+
+mt:TourismEvent a owl:Class ;
+    rdfs:subClassOf schema:Event , dt:EntertainmentAndEvent ;
+    rdfs:label "Événement touristique"@fr , "Tourism event"@en , "حدث سياحي"@ar ;
+    rdfs:comment "Événement ouvert aux visiteurs."@fr , "Event open to visitors."@en .
+
+mt:Festival a owl:Class ;
+    rdfs:subClassOf mt:TourismEvent , dt:Festival ;
+    rdfs:label "Festival"@fr , "Festival"@en , "مهرجان"@ar ;
+    rdfs:comment "Festival culturel ou musical."@fr , "Cultural or music festival."@en .
+
+mt:Moussem a owl:Class ;
+    rdfs:subClassOf mt:TourismEvent , dt:TraditionalCelebration ;
+    rdfs:label "Moussem"@fr , "Moussem (traditional fair)"@en , "موسم"@ar ;
+    rdfs:comment "Grande fête traditionnelle, souvent liée au pèlerinage à un saint, avec foire et spectacles (fantasia)."@fr , "Large traditional celebration, often tied to a saint's pilgrimage, with a fair and shows (fantasia)."@en .
+
+mt:SportsEvent a owl:Class ;
+    rdfs:subClassOf mt:TourismEvent , schema:SportsEvent ;
+    rdfs:label "Événement sportif"@fr , "Sports event"@en , "حدث رياضي"@ar ;
+    rdfs:comment "Événement sportif. Aucun match ni calendrier ne doit être saisi sans source officielle."@fr , "Sports event. No match or schedule may be entered without an official source."@en .
+
+mt:Circuit a owl:Class ;
+    rdfs:subClassOf dt:Route , schema:Trip ;
+    rdfs:label "Circuit touristique"@fr , "Tourist circuit"@en , "مسار سياحي"@ar ;
+    rdfs:comment "Itinéraire reliant plusieurs ressources (voir mt:includesStop)."@fr , "Itinerary linking several resources (see mt:includesStop)."@en .
+
+
+#################################################################
+# 12. CLASSES DE VOCABULAIRE ET DE PROVENANCE
+#################################################################
+
+mt:TouristCategory a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    rdfs:label "Catégorie touristique"@fr , "Tourist category"@en , "فئة سياحية"@ar ;
+    rdfs:comment "Grande catégorie de recherche (patrimoine, gastronomie, bien-être…)."@fr , "Broad search category (heritage, gastronomy, wellness…)."@en .
+
+mt:CulturalPractice a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    rdfs:label "Pratique culturelle"@fr , "Cultural practice"@en , "ممارسة ثقافية"@ar ;
+    rdfs:comment "Pratique ou tradition immatérielle (musique, rite, fête, savoir-faire)."@fr , "Intangible practice or tradition (music, rite, celebration, know-how)."@en .
+
+mt:CraftType a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    rdfs:label "Type d'artisanat"@fr , "Craft type"@en , "نوع الصناعة التقليدية"@ar ;
+    rdfs:comment "Savoir-faire artisanal (zellige, tapis, poterie…)."@fr , "Artisanal know-how (zellige, carpets, pottery…)."@en .
+
+mt:Dish a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    rdfs:label "Plat ou spécialité"@fr , "Dish or specialty"@en , "طبق أو تخصص"@ar ;
+    rdfs:comment "Plat ou spécialité culinaire marocaine."@fr , "Moroccan dish or culinary specialty."@en .
+
+mt:StreetFoodDish a owl:Class ;
+    rdfs:subClassOf mt:Dish ;
+    rdfs:label "Plat de cuisine de rue"@fr , "Street food dish"@en , "طبق من أكل الشارع"@ar ;
+    rdfs:comment "Spécialité typique de la cuisine de rue."@fr , "Specialty typical of street food."@en .
+
+mt:DataSource a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    rdfs:label "Source de données"@fr , "Data source"@en , "مصدر البيانات"@ar ;
+    rdfs:comment "Jeu de données ou service d'où provient une information, avec sa licence."@fr , "Dataset or service an item comes from, with its licence."@en .
+
+mt:VerificationStatus a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    rdfs:label "Statut de vérification"@fr , "Verification status"@en , "حالة التحقق"@ar ;
+    rdfs:comment "Niveau de confiance d'une information : confirmé, candidat ou illustratif."@fr , "Confidence level of a piece of information: confirmed, candidate or illustrative."@en .
+
+
+#################################################################
+# 13. CLASSES DÉFINIES — classées automatiquement par le raisonneur
+#################################################################
+
+mt:UnescoSite a owl:Class ;
+    owl:equivalentClass [ a owl:Class ;
+        owl:intersectionOf ( mt:TouristSite [ a owl:Restriction ; owl:onProperty mt:unescoListed ; owl:hasValue true ] ) ] ;
+    rdfs:label "Site UNESCO"@fr , "UNESCO site"@en , "موقع اليونسكو"@ar ;
+    rdfs:comment "Site touristique dont mt:unescoListed vaut vrai. Classé automatiquement."@fr , "Tourist site whose mt:unescoListed is true. Classified automatically."@en .
+
+mt:MedinaSite a owl:Class ;
+    owl:equivalentClass [ a owl:Class ;
+        owl:intersectionOf ( mt:TouristSite [ a owl:Restriction ; owl:onProperty mt:locatedIn ; owl:someValuesFrom mt:Medina ] ) ] ;
+    rdfs:label "Site situé dans une médina"@fr , "Site inside a medina"@en , "موقع داخل المدينة العتيقة"@ar ;
+    rdfs:comment "Site touristique situé (même indirectement) dans une médina."@fr , "Tourist site located (even indirectly) inside a medina."@en .
+
+mt:HeritageCity a owl:Class ;
+    owl:equivalentClass [ a owl:Class ;
+        owl:intersectionOf ( mt:City [ a owl:Restriction ; owl:onProperty mt:contains ; owl:someValuesFrom mt:HeritageSite ] ) ] ;
+    rdfs:label "Ville patrimoniale"@fr , "Heritage city"@en , "مدينة تراثية"@ar ;
+    rdfs:comment "Ville qui contient (même indirectement) au moins un site patrimonial."@fr , "City containing (even indirectly) at least one heritage site."@en .
+
+mt:WellnessDestination a owl:Class ;
+    owl:equivalentClass [ a owl:Class ;
+        owl:intersectionOf ( mt:City [ a owl:Restriction ; owl:onProperty mt:contains ; owl:someValuesFrom mt:WellnessPlace ] ) ] ;
+    rdfs:label "Destination bien-être"@fr , "Wellness destination"@en , "وجهة للعناية والاسترخاء"@ar ;
+    rdfs:comment "Ville qui contient au moins un lieu de bien-être (hammam, spa)."@fr , "City containing at least one wellness place (hammam, spa)."@en .
+
+mt:CraftsDestination a owl:Class ;
+    owl:equivalentClass [ a owl:Class ;
+        owl:intersectionOf ( mt:City [ a owl:Restriction ; owl:onProperty mt:contains ; owl:someValuesFrom mt:CraftPlace ] ) ] ;
+    rdfs:label "Destination d'artisanat"@fr , "Crafts destination"@en , "وجهة للصناعة التقليدية"@ar ;
+    rdfs:comment "Ville qui contient au moins un lieu d'artisanat (souk, atelier, tannerie, coopérative)."@fr , "City containing at least one craft place (souk workshop, tannery, cooperative)."@en .
+
+mt:CoastalDestination a owl:Class ;
+    owl:equivalentClass [ a owl:Class ;
+        owl:intersectionOf ( mt:Destination [ a owl:Restriction ; owl:onProperty mt:contains ; owl:someValuesFrom mt:Beach ] ) ] ;
+    rdfs:label "Destination balnéaire"@fr , "Seaside destination"@en , "وجهة شاطئية"@ar ;
+    rdfs:comment "Destination qui contient au moins une plage."@fr , "Destination containing at least one beach."@en .
+
+
+# Les territoires sont des catégories mutuellement exclusives.
+[] a owl:AllDisjointClasses ; owl:members ( mt:Region mt:Province mt:City mt:Village ) .
+
+
+#################################################################
+# 14. PROPRIÉTÉS D'OBJET
+#################################################################
+
+mt:locatedIn a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:label "situé dans"@fr , "located in"@en , "يوجد في"@ar ;
+    rdfs:comment "Relation de contenance géographique, transitive : un site dans une médina, dans une ville, dans une région est aussi dans la région."@fr , "Transitive geographic containment: a site in a medina, in a city, in a region is also in the region."@en ;
+    rdfs:subPropertyOf schema:containedInPlace ;
+    rdfs:range schema:Place ;
+    owl:inverseOf mt:contains .
+
+mt:contains a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:label "contient"@fr , "contains"@en , "يحتوي على"@ar ;
+    rdfs:comment "Inverse de mt:locatedIn. Permet de lister tous les sites d'une ville ou d'une région."@fr , "Inverse of mt:locatedIn. Lists all sites of a city or region."@en ;
+    rdfs:domain schema:Place .
+
+mt:nearTo a owl:ObjectProperty , owl:SymmetricProperty ;
+    rdfs:label "proche de"@fr , "near to"@en , "قريب من"@ar ;
+    rdfs:comment "Proximité documentée entre deux lieux. À n'utiliser qu'avec une source ou des coordonnées fiables."@fr , "Documented proximity between two places. Use only with a reliable source or coordinates."@en ;
+    rdfs:domain schema:Place ;
+    rdfs:range schema:Place .
+
+mt:connectedTo a owl:ObjectProperty , owl:SymmetricProperty ;
+    rdfs:label "relié à"@fr , "connected to"@en , "مرتبط بـ"@ar ;
+    rdfs:comment "Lien de transport documenté entre deux destinations (train, route, vol). À sourcer."@fr , "Documented transport link between two destinations (train, road, flight). Needs a source."@en ;
+    rdfs:domain mt:Destination ;
+    rdfs:range mt:Destination .
+
+mt:regionalCapital a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:label "chef-lieu"@fr , "regional capital"@en , "عاصمة الجهة"@ar ;
+    rdfs:comment "Ville chef-lieu d'une région."@fr , "Capital city of a region."@en ;
+    rdfs:domain mt:Region ;
+    rdfs:range mt:City .
+
+mt:hasCategory a owl:ObjectProperty ;
+    rdfs:label "a pour catégorie"@fr , "has category"@en , "له فئة"@ar ;
+    rdfs:comment "Relie une ressource à une catégorie touristique."@fr , "Links a resource to a tourist category."@en ;
+    rdfs:range mt:TouristCategory .
+
+mt:featuresPractice a owl:ObjectProperty ;
+    rdfs:label "met en valeur la pratique"@fr , "features practice"@en , "يبرز الممارسة"@ar ;
+    rdfs:comment "Relie un lieu ou un événement à une pratique culturelle (ex. un festival qui met en valeur la musique gnaoua)."@fr , "Links a place or event to a cultural practice (e.g. a festival showcasing Gnawa music)."@en ;
+    rdfs:range mt:CulturalPractice .
+
+mt:offersCraft a owl:ObjectProperty ;
+    rdfs:label "propose l'artisanat"@fr , "offers craft"@en , "يقدم الصناعة"@ar ;
+    rdfs:comment "Relie un lieu d'artisanat au savoir-faire qu'on y trouve."@fr , "Links a craft place to the craft found there."@en ;
+    rdfs:domain mt:CraftPlace ;
+    rdfs:range mt:CraftType .
+
+mt:servesDish a owl:ObjectProperty ;
+    rdfs:label "sert le plat"@fr , "serves dish"@en , "يقدم الطبق"@ar ;
+    rdfs:comment "Relie un lieu de restauration à une spécialité qu'il sert."@fr , "Links a food place to a specialty it serves."@en ;
+    rdfs:domain mt:FoodPlace ;
+    rdfs:range mt:Dish .
+
+mt:includesStop a owl:ObjectProperty ;
+    rdfs:label "comprend l'étape"@fr , "includes stop"@en , "يتضمن محطة"@ar ;
+    rdfs:comment "Relie un circuit aux ressources qui le composent."@fr , "Links a circuit to the resources it comprises."@en ;
+    rdfs:domain mt:Circuit ;
+    rdfs:range mt:TourismPlace .
+
+mt:fromDataset a owl:ObjectProperty ;
+    rdfs:label "provient du jeu de données"@fr , "from dataset"@en , "مصدره مجموعة البيانات"@ar ;
+    rdfs:comment "Relie une ressource à la source de données dont elle provient."@fr , "Links a resource to the data source it comes from."@en ;
+    rdfs:range mt:DataSource .
+
+mt:hasVerificationStatus a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:label "a pour statut de vérification"@fr , "has verification status"@en , "له حالة تحقق"@ar ;
+    rdfs:comment "Indique si l'information est confirmée, candidate ou illustrative (exigence de la fiche projet)."@fr , "States whether the information is confirmed, candidate or illustrative (project brief requirement)."@en ;
+    rdfs:range mt:VerificationStatus .
+
+
+#################################################################
+# 15. PROPRIÉTÉS DE DONNÉES
+#################################################################
+
+mt:unescoListed a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "inscrit à l'UNESCO"@fr , "UNESCO listed"@en , "مصنف لدى اليونسكو"@ar ;
+    rdfs:comment "Vrai si le site est inscrit au patrimoine mondial de l'UNESCO (à sourcer)."@fr , "True if the site is on the UNESCO World Heritage List (needs a source)."@en ;
+    rdfs:range xsd:boolean .
+
+mt:source a owl:DatatypeProperty ;
+    rdfs:label "source"@fr , "source"@en , "المصدر"@ar ;
+    rdfs:comment "URL ou identifiant de la source de l'information (provenance)."@fr , "URL or identifier of the information's source (provenance)."@en ;
+    rdfs:range xsd:anyURI .
+
+mt:collectedOn a owl:DatatypeProperty ;
+    rdfs:label "date de collecte"@fr , "collected on"@en , "تاريخ الجمع"@ar ;
+    rdfs:comment "Date et heure d'extraction de l'information (xsd:dateTime : xsd:date n'est pas géré par le raisonneur HermiT)."@fr , "Date and time the information was extracted (xsd:dateTime: xsd:date is not supported by the HermiT reasoner)."@en ;
+    rdfs:range xsd:dateTime .
+
+mt:license a owl:DatatypeProperty ;
+    rdfs:label "licence"@fr , "licence"@en , "الرخصة"@ar ;
+    rdfs:comment "URL de la licence de réutilisation du jeu de données."@fr , "URL of the dataset's reuse licence."@en ;
+    rdfs:domain mt:DataSource ;
+    rdfs:range xsd:anyURI .
+
+mt:accessFormat a owl:DatatypeProperty ;
+    rdfs:label "format d'accès"@fr , "access format"@en , "صيغة الولوج"@ar ;
+    rdfs:comment "Format ou mode d'accès (SPARQL, JSON, CSV…)."@fr , "Access format or mode (SPARQL, JSON, CSV…)."@en ;
+    rdfs:domain mt:DataSource ;
+    rdfs:range xsd:string .
+
+
+#################################################################
+# 16. VOCABULAIRE : STATUTS DE VÉRIFICATION
+#################################################################
+
+voc:Confirmed a mt:VerificationStatus ;
+    rdfs:label "Confirmé"@fr , "Confirmed"@en , "مؤكَّد"@ar ;
+    rdfs:comment "Information vérifiée auprès d'une source fiable ou officielle."@fr , "Information verified against a reliable or official source."@en .
+
+voc:Candidate a mt:VerificationStatus ;
+    rdfs:label "Candidat"@fr , "Candidate"@en , "مرشَّح"@ar ;
+    rdfs:comment "Information plausible mais non confirmée officiellement (ex. ville ou stade candidat)."@fr , "Plausible information not officially confirmed (e.g. candidate city or stadium)."@en .
+
+voc:Illustrative a mt:VerificationStatus ;
+    rdfs:label "Illustratif"@fr , "Illustrative"@en , "توضيحي"@ar ;
+    rdfs:comment "Donnée d'exemple, pour la démonstration uniquement ; ne pas la présenter comme un fait."@fr , "Example data for demonstration only; do not present as fact."@en .
+
+[] a owl:AllDifferent ; owl:distinctMembers ( voc:Confirmed voc:Candidate voc:Illustrative ) .
+
+
+#################################################################
+# 17. VOCABULAIRE : CATÉGORIES TOURISTIQUES
+#################################################################
+
+voc:Heritage a mt:TouristCategory ;
+    rdfs:label "Patrimoine"@fr , "Heritage"@en , "التراث"@ar .
+
+voc:Gastronomy a mt:TouristCategory ;
+    rdfs:label "Gastronomie"@fr , "Gastronomy"@en , "فنون الطبخ"@ar .
+
+voc:Wellness a mt:TouristCategory ;
+    rdfs:label "Bien-être"@fr , "Wellness"@en , "العناية والاسترخاء"@ar .
+
+voc:Nature a mt:TouristCategory ;
+    rdfs:label "Nature"@fr , "Nature"@en , "الطبيعة"@ar .
+
+voc:Crafts a mt:TouristCategory ;
+    rdfs:label "Artisanat"@fr , "Crafts"@en , "الصناعة التقليدية"@ar .
+
+voc:Spirituality a mt:TouristCategory ;
+    rdfs:label "Spiritualité"@fr , "Spirituality"@en , "الروحانيات"@ar .
+
+voc:Sports a mt:TouristCategory ;
+    rdfs:label "Sport"@fr , "Sports"@en , "الرياضة"@ar .
+
+voc:Festivals a mt:TouristCategory ;
+    rdfs:label "Fêtes et festivals"@fr , "Festivals and celebrations"@en , "المهرجانات والاحتفالات"@ar .
+
+voc:Seaside a mt:TouristCategory ;
+    rdfs:label "Balnéaire"@fr , "Seaside"@en , "السياحة الشاطئية"@ar .
+
+voc:Desert a mt:TouristCategory ;
+    rdfs:label "Désert"@fr , "Desert"@en , "الصحراء"@ar .
+
+
+#################################################################
+# 18. VOCABULAIRE : PRATIQUES CULTURELLES
+#################################################################
+
+voc:Gnaoua a mt:CulturalPractice ;
+    rdfs:label "Gnaoua"@fr , "Gnawa"@en , "كناوة"@ar ;
+    rdfs:comment "Musique et rituel de confrérie issus d'Afrique subsaharienne, emblématiques d'Essaouira et de Marrakech."@fr , "Brotherhood music and ritual of sub-Saharan origin, emblematic of Essaouira and Marrakech."@en .
+
+voc:Tbourida a mt:CulturalPractice ;
+    rdfs:label "Tbourida (fantasia)"@fr , "Tbourida (fantasia)"@en , "التبوريدة"@ar ;
+    rdfs:comment "Art équestre traditionnel : charge de cavaliers et tir synchronisé."@fr , "Traditional equestrian art: a rider charge with synchronised shooting."@en .
+
+voc:Ahidous a mt:CulturalPractice ;
+    rdfs:label "Ahidous"@fr , "Ahidous"@en , "أحيدوس"@ar ;
+    rdfs:comment "Danse et chant collectifs amazighes du Moyen Atlas."@fr , "Collective Amazigh dance and song of the Middle Atlas."@en .
+
+voc:Aissaoua a mt:CulturalPractice ;
+    rdfs:label "Aïssaoua"@fr , "Aissaoua"@en , "عيساوة"@ar ;
+    rdfs:comment "Confrérie soufie connue pour ses chants et rituels, notamment lors des moussems."@fr , "Sufi brotherhood known for its songs and rituals, notably during moussems."@en .
+
+voc:MintTeaRitual a mt:CulturalPractice ;
+    rdfs:label "Rituel du thé à la menthe"@fr , "Mint tea ritual"@en , "طقس الشاي بالنعناع"@ar ;
+    rdfs:comment "Préparation et service du thé, geste central de l'hospitalité marocaine."@fr , "Preparing and serving tea, a central gesture of Moroccan hospitality."@en .
+
+voc:Neggafa a mt:CulturalPractice ;
+    rdfs:label "Négafa"@fr , "Neggafa (wedding ceremony service)"@en , "النكافة"@ar ;
+    rdfs:comment "Savoir-faire de la préparation et de l'accompagnement de la mariée (tenues, bijoux, cérémonie)."@fr , "Know-how of preparing and accompanying the bride (outfits, jewellery, ceremony)."@en .
+
+voc:Chouafa a mt:CulturalPractice ;
+    rdfs:label "Chouafa"@fr , "Chouafa (traditional clairvoyant)"@en , "الشوافة"@ar ;
+    rdfs:comment "Pratique traditionnelle de voyance, présente dans la culture populaire. À présenter comme une pratique culturelle, avec respect et sans caution."@fr , "Traditional clairvoyance practice found in popular culture. Present as a cultural practice, respectfully and without endorsement."@en .
+
+
+#################################################################
+# 19. VOCABULAIRE : TYPES D'ARTISANAT
+#################################################################
+
+voc:Zellige a mt:CraftType ;
+    rdfs:label "Zellige"@fr , "Zellige tilework"@en , "الزليج"@ar .
+
+voc:Tadelakt a mt:CraftType ;
+    rdfs:label "Tadelakt"@fr , "Tadelakt lime plaster"@en , "التادلاكت"@ar .
+
+voc:BerberCarpet a mt:CraftType ;
+    rdfs:label "Tapis amazigh"@fr , "Amazigh carpet"@en , "الزربية الأمازيغية"@ar .
+
+voc:Pottery a mt:CraftType ;
+    rdfs:label "Poterie"@fr , "Pottery"@en , "الفخار"@ar .
+
+voc:Leatherwork a mt:CraftType ;
+    rdfs:label "Maroquinerie"@fr , "Leatherwork"@en , "الصناعة الجلدية"@ar .
+
+voc:Copperware a mt:CraftType ;
+    rdfs:label "Dinanderie (cuivre)"@fr , "Copperware"@en , "الأواني النحاسية"@ar .
+
+voc:ThuyaWood a mt:CraftType ;
+    rdfs:label "Bois de thuya"@fr , "Thuya woodwork"@en , "نجارة خشب العرعار"@ar .
+
+voc:Babouches a mt:CraftType ;
+    rdfs:label "Babouches"@fr , "Babouche slippers"@en , "البلغة"@ar .
+
+voc:ArganOil a mt:CraftType ;
+    rdfs:label "Huile d'argan"@fr , "Argan oil"@en , "زيت الأركان"@ar .
+
+voc:Embroidery a mt:CraftType ;
+    rdfs:label "Broderie"@fr , "Embroidery"@en , "الطرز"@ar .
+
+voc:AmazighJewelry a mt:CraftType ;
+    rdfs:label "Bijoux amazighes"@fr , "Amazigh jewellery"@en , "الحلي الأمازيغية"@ar .
+
+voc:Caftan a mt:CraftType ;
+    rdfs:label "Caftan"@fr , "Caftan"@en , "القفطان"@ar .
+
+
+#################################################################
+# 20. VOCABULAIRE : PLATS ET SPÉCIALITÉS
+#################################################################
+
+voc:Tajine a mt:Dish ;
+    rdfs:label "Tajine"@fr , "Tagine"@en , "الطاجين"@ar .
+
+voc:Couscous a mt:Dish ;
+    rdfs:label "Couscous"@fr , "Couscous"@en , "الكسكس"@ar .
+
+voc:Pastilla a mt:Dish ;
+    rdfs:label "Pastilla"@fr , "Pastilla (bastilla)"@en , "البسطيلة"@ar .
+
+voc:Harira a mt:Dish ;
+    rdfs:label "Harira"@fr , "Harira soup"@en , "الحريرة"@ar .
+
+voc:Tanjia a mt:Dish ;
+    rdfs:label "Tanjia"@fr , "Tanjia"@en , "الطنجية"@ar .
+
+voc:Mechoui a mt:Dish ;
+    rdfs:label "Méchoui"@fr , "Mechoui (roast lamb)"@en , "المشوي"@ar .
+
+voc:Rfissa a mt:Dish ;
+    rdfs:label "Rfissa"@fr , "Rfissa"@en , "الرفيسة"@ar .
+
+voc:Zaalouk a mt:Dish ;
+    rdfs:label "Zaalouk"@fr , "Zaalouk (aubergine salad)"@en , "زعلوك"@ar .
+
+voc:Briouates a mt:Dish ;
+    rdfs:label "Briouates"@fr , "Briouats"@en , "البريوات"@ar .
+
+voc:Chebakia a mt:Dish ;
+    rdfs:label "Chebakia"@fr , "Chebakia"@en , "الشباكية"@ar .
+
+voc:Amlou a mt:Dish ;
+    rdfs:label "Amlou"@fr , "Amlou"@en , "أملو"@ar .
+
+voc:Sfenj a mt:StreetFoodDish ;
+    rdfs:label "Sfenj"@fr , "Sfenj (Moroccan doughnut)"@en , "السفنج"@ar .
+
+voc:Msemen a mt:StreetFoodDish ;
+    rdfs:label "Msemen"@fr , "Msemen"@en , "المسمن"@ar .
+
+voc:Maakouda a mt:StreetFoodDish ;
+    rdfs:label "Maakouda"@fr , "Maakouda (potato fritter)"@en , "المعقودة"@ar .
+
+voc:Bissara a mt:StreetFoodDish ;
+    rdfs:label "Bissara"@fr , "Bissara (fava bean soup)"@en , "البيصارة"@ar .
+
+
+#################################################################
+# 21. VOCABULAIRE : SOURCES DE DONNÉES ET LICENCES
+#################################################################
+
+voc:Wikidata a mt:DataSource ;
+    rdfs:label "Wikidata"@fr , "Wikidata"@en , "ويكي بيانات"@ar ;
+    rdfs:comment "Base de connaissances ouverte ; données sous licence CC0."@fr , "Open knowledge base; data under CC0."@en ;
+    mt:license "https://creativecommons.org/publicdomain/zero/1.0/"^^xsd:anyURI ;
+    mt:accessFormat "SPARQL / RDF" .
+
+voc:OpenStreetMap a mt:DataSource ;
+    rdfs:label "OpenStreetMap"@fr , "OpenStreetMap"@en , "خريطة الشارع المفتوحة"@ar ;
+    rdfs:comment "Données cartographiques ouvertes sous licence ODbL ; attribution obligatoire."@fr , "Open map data under ODbL; attribution required."@en ;
+    mt:license "https://opendatacommons.org/licenses/odbl/"^^xsd:anyURI ;
+    mt:accessFormat "JSON (Overpass API)" .
+
+voc:DataGovMa a mt:DataSource ;
+    rdfs:label "Portail Open Data du Maroc"@fr , "Morocco Open Data portal"@en , "البوابة الوطنية للمعطيات المفتوحة"@ar ;
+    rdfs:comment "Portail national de données ouvertes. La licence de chaque jeu de données est à vérifier individuellement."@fr , "National open data portal. Each dataset's licence must be checked individually."@en ;
+    mt:accessFormat "CSV / XLSX / JSON" .
+
+
+#################################################################
+# 22. DONNÉES DE RÉFÉRENCE : LES 12 RÉGIONS ET LEURS CHEFS-LIEUX
+#################################################################
+
+# Source : https://en.wikipedia.org/wiki/Regions_of_Morocco (consultée le 2026-11-30).
+# Les noms arabes sont donnés de mémoire : à vérifier avant publication.
+
+region:TangerTetouanAlHoceima a mt:Region ;
+    rdfs:label "Tanger-Tétouan-Al Hoceïma"@fr , "Tangier-Tetouan-Al Hoceima"@en , "طنجة-تطوان-الحسيمة"@ar ;
+    mt:regionalCapital city:Tanger ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+city:Tanger a mt:City ;
+    rdfs:label "Tanger"@fr , "Tangier"@en , "طنجة"@ar ;
+    mt:locatedIn region:TangerTetouanAlHoceima ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+region:Oriental a mt:Region ;
+    rdfs:label "L'Oriental"@fr , "Oriental"@en , "الجهة الشرقية"@ar ;
+    mt:regionalCapital city:Oujda ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+city:Oujda a mt:City ;
+    rdfs:label "Oujda"@fr , "Oujda"@en , "وجدة"@ar ;
+    mt:locatedIn region:Oriental ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+region:FesMeknes a mt:Region ;
+    rdfs:label "Fès-Meknès"@fr , "Fès-Meknès"@en , "فاس-مكناس"@ar ;
+    mt:regionalCapital city:Fes ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+city:Fes a mt:City ;
+    rdfs:label "Fès"@fr , "Fès"@en , "فاس"@ar ;
+    mt:locatedIn region:FesMeknes ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+region:RabatSaleKenitra a mt:Region ;
+    rdfs:label "Rabat-Salé-Kénitra"@fr , "Rabat-Salé-Kénitra"@en , "الرباط-سلا-القنيطرة"@ar ;
+    mt:regionalCapital city:Rabat ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+city:Rabat a mt:City ;
+    rdfs:label "Rabat"@fr , "Rabat"@en , "الرباط"@ar ;
+    mt:locatedIn region:RabatSaleKenitra ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+region:BeniMellalKhenifra a mt:Region ;
+    rdfs:label "Béni Mellal-Khénifra"@fr , "Béni Mellal-Khénifra"@en , "بني ملال-خنيفرة"@ar ;
+    mt:regionalCapital city:BeniMellal ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+city:BeniMellal a mt:City ;
+    rdfs:label "Béni Mellal"@fr , "Béni Mellal"@en , "بني ملال"@ar ;
+    mt:locatedIn region:BeniMellalKhenifra ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+region:CasablancaSettat a mt:Region ;
+    rdfs:label "Casablanca-Settat"@fr , "Casablanca-Settat"@en , "الدار البيضاء-سطات"@ar ;
+    mt:regionalCapital city:Casablanca ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+city:Casablanca a mt:City ;
+    rdfs:label "Casablanca"@fr , "Casablanca"@en , "الدار البيضاء"@ar ;
+    mt:locatedIn region:CasablancaSettat ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+region:MarrakechSafi a mt:Region ;
+    rdfs:label "Marrakech-Safi"@fr , "Marrakesh-Safi"@en , "مراكش-آسفي"@ar ;
+    mt:regionalCapital city:Marrakech ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+city:Marrakech a mt:City ;
+    rdfs:label "Marrakesh"@fr , "Marrakesh"@en , "مراكش"@ar ;
+    mt:locatedIn region:MarrakechSafi ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+region:DraaTafilalet a mt:Region ;
+    rdfs:label "Drâa-Tafilalet"@fr , "Drâa-Tafilalet"@en , "درعة-تافيلالت"@ar ;
+    mt:regionalCapital city:Errachidia ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+city:Errachidia a mt:City ;
+    rdfs:label "Errachidia"@fr , "Errachidia"@en , "الرشيدية"@ar ;
+    mt:locatedIn region:DraaTafilalet ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+region:SoussMassa a mt:Region ;
+    rdfs:label "Souss-Massa"@fr , "Souss-Massa"@en , "سوس-ماسة"@ar ;
+    mt:regionalCapital city:Agadir ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+city:Agadir a mt:City ;
+    rdfs:label "Agadir"@fr , "Agadir"@en , "أكادير"@ar ;
+    mt:locatedIn region:SoussMassa ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+region:GuelmimOuedNoun a mt:Region ;
+    rdfs:label "Guelmim-Oued Noun"@fr , "Guelmim-Oued Noun"@en , "كلميم-واد نون"@ar ;
+    mt:regionalCapital city:Guelmim ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+city:Guelmim a mt:City ;
+    rdfs:label "Guelmim"@fr , "Guelmim"@en , "كلميم"@ar ;
+    mt:locatedIn region:GuelmimOuedNoun ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+region:LaayouneSakiaElHamra a mt:Region ;
+    rdfs:label "Laâyoune-Sakia El Hamra"@fr , "Laâyoune-Sakia El Hamra"@en , "العيون-الساقية الحمراء"@ar ;
+    mt:regionalCapital city:Laayoune ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+city:Laayoune a mt:City ;
+    rdfs:label "Laâyoune"@fr , "Laâyoune"@en , "العيون"@ar ;
+    mt:locatedIn region:LaayouneSakiaElHamra ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+region:DakhlaOuedEdDahab a mt:Region ;
+    rdfs:label "Dakhla-Oued Ed-Dahab"@fr , "Dakhla-Oued Ed-Dahab"@en , "الداخلة-وادي الذهب"@ar ;
+    mt:regionalCapital city:Dakhla ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+city:Dakhla a mt:City ;
+    rdfs:label "Dakhla"@fr , "Dakhla"@en , "الداخلة"@ar ;
+    mt:locatedIn region:DakhlaOuedEdDahab ;
+    mt:hasVerificationStatus voc:Confirmed ;
+    mt:source "https://en.wikipedia.org/wiki/Regions_of_Morocco"^^xsd:anyURI .
+
+
+#################################################################
+# 23. EXEMPLES ILLUSTRATIFS (à supprimer ou remplacer par les données importées)
+#################################################################
+
+# Tous marqués voc:Illustrative : démonstration de l'inférence uniquement.
+
+city:Meknes a mt:City ;
+    rdfs:label "Meknès"@fr , "Meknes"@en , "مكناس"@ar ;
+    mt:locatedIn region:FesMeknes ;
+    mt:hasVerificationStatus voc:Illustrative .
+
+city:Essaouira a mt:City ;
+    rdfs:label "Essaouira"@fr , "Essaouira"@en , "الصويرة"@ar ;
+    mt:locatedIn region:MarrakechSafi ;
+    mt:hasVerificationStatus voc:Illustrative .
+
+monument:BabMansour a mt:HistoricGate ;
+    rdfs:label "Bab Mansour"@fr , "Bab Mansour"@en , "باب المنصور"@ar ;
+    mt:locatedIn city:Meknes ;
+    mt:hasCategory voc:Heritage ;
+    mt:hasVerificationStatus voc:Illustrative .
+
+site:FesElBali a mt:Medina ;
+    rdfs:label "Fès el-Bali"@fr , "Fez el-Bali"@en , "فاس البالي"@ar ;
+    mt:locatedIn city:Fes ;
+    mt:unescoListed true ;
+    mt:hasCategory voc:Heritage ;
+    mt:hasVerificationStatus voc:Illustrative .
+
+monument:MedersaBouInania a mt:Madrasa ;
+    rdfs:label "Médersa Bou Inania"@fr , "Bou Inania Madrasa"@en , "المدرسة البوعنانية"@ar ;
+    mt:locatedIn site:FesElBali ;
+    mt:hasCategory voc:Heritage ;
+    mt:hasVerificationStatus voc:Illustrative .
+
+event:FestivalGnaoua a mt:Festival ;
+    rdfs:label "Festival Gnaoua et Musiques du Monde"@fr , "Gnaoua and World Music Festival"@en , "مهرجان كناوة وموسيقى العالم"@ar ;
+    mt:locatedIn city:Essaouira ;
+    mt:featuresPractice voc:Gnaoua ;
+    mt:hasCategory voc:Festivals ;
+    mt:hasVerificationStatus voc:Illustrative .
+
+
+# Inférences attendues avec HermiT (voir ONTOLOGIE_GUIDE.md) :
+#  - Bab Mansour : Monument, HeritageSite, TouristSite, TouristAttraction, dt:PointOfInterest
+#  - Meknès et Fès : HeritageCity (ils contiennent un site patrimonial)
+#  - Fès el-Bali : UnescoSite ; Médersa Bou Inania : MedinaSite
+#  - Région Fès-Meknès contient Bab Mansour, Fès el-Bali et la médersa (transitivité)
+
+
+#################################################################
+# 24. ALIGNEMENT EXTERNE : classes de schema.org et de DATAtourisme référencées
+#################################################################
+
+# Déclarées ici pour que le fichier s'ouvre seul. Si datatourisme.ttl est aussi chargé,
+# ces déclarations coïncident avec les classes réelles (mêmes IRI).
+
+schema:containedInPlace a owl:ObjectProperty .
+
+dt:Accommodation a owl:Class .
+
+dt:ArcheologicalSite a owl:Class .
+
+dt:Beach a owl:Class .
+
+dt:CampingAndCaravanning a owl:Class .
+
+dt:CityHeritage a owl:Class .
+
+dt:CulturalSite a owl:Class .
+
+dt:EntertainmentAndEvent a owl:Class .
+
+dt:Festival a owl:Class .
+
+dt:FoodEstablishment a owl:Class .
+
+dt:Guesthouse a owl:Class .
+
+dt:Hammam a owl:Class .
+
+dt:Hotel a owl:Class .
+
+dt:Mosque a owl:Class .
+
+dt:Mountain a owl:Class .
+
+dt:Museum a owl:Class .
+
+dt:NaturalHeritage a owl:Class .
+
+dt:Palace a owl:Class .
+
+dt:PointOfInterest a owl:Class .
+
+dt:ReligiousSite a owl:Class .
+
+dt:RemarkableBuilding a owl:Class .
+
+dt:Restaurant a owl:Class .
+
+dt:Route a owl:Class .
+
+dt:Spa a owl:Class .
+
+dt:Stadium a owl:Class .
+
+dt:TraditionalCelebration a owl:Class .
+
+dt:Waterfall a owl:Class .
+
+schema:AdministrativeArea a owl:Class .
+
+schema:Airport a owl:Class .
+
+schema:Bakery a owl:Class .
+
+schema:BusStation a owl:Class .
+
+schema:CafeOrCoffeeShop a owl:Class .
+
+schema:City a owl:Class .
+
+schema:Event a owl:Class .
+
+schema:FoodEstablishment a owl:Class .
+
+schema:GolfCourse a owl:Class .
+
+schema:Hostel a owl:Class .
+
+schema:Hotel a owl:Class .
+
+schema:LandmarksOrHistoricalBuildings a owl:Class .
+
+schema:LodgingBusiness a owl:Class .
+
+schema:Museum a owl:Class .
+
+schema:Park a owl:Class .
+
+schema:Place a owl:Class .
+
+schema:Restaurant a owl:Class .
+
+schema:SportsActivityLocation a owl:Class .
+
+schema:SportsEvent a owl:Class .
+
+schema:StadiumOrArena a owl:Class .
+
+schema:TouristAttraction a owl:Class .
+
+schema:TrainStation a owl:Class .
+
+schema:Trip a owl:Class .
