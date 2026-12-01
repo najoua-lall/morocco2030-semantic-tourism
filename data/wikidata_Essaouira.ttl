@@ -1,0 +1,42 @@
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/museum/BaytDakira-Q102401443> a mt:Museum ;
+    rdfs:label "Bayt Dakira"@fr ;
+    mt:collectedOn "2026-12-01T07:52:46+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Essaouira> ;
+    mt:source "https://www.wikidata.org/wiki/Q102401443"^^xsd:anyURI ;
+    schema1:description "musée juif à Essaouira, Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q102401443> ;
+    owl:sameAs wd:Q102401443 .
+
+<http://example.org/morocco2030/resource/museum/MuseeSidiMohammedBenAbdellah-Q3855723> a mt:Museum ;
+    rdfs:label "musée Sidi-Mohammed-ben-Abdellah"@fr ;
+    mt:collectedOn "2026-12-01T07:52:46+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Essaouira> ;
+    mt:source "https://www.wikidata.org/wiki/Q3855723"^^xsd:anyURI ;
+    schema1:description "site du patrimoine culturel marocain"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3855723> ;
+    owl:sameAs wd:Q3855723 .
+
+<http://example.org/morocco2030/resource/geo/Q102401443> a schema1:GeoCoordinates ;
+    schema1:latitude 31.513451806 ;
+    schema1:longitude -9.771117673 .
+
+<http://example.org/morocco2030/resource/geo/Q3855723> a schema1:GeoCoordinates ;
+    schema1:latitude 31.51388056 ;
+    schema1:longitude -9.77145 .
+
+<http://example.org/morocco2030/resource/city/Essaouira> a mt:City ;
+    rdfs:label "Essaouira"@fr ;
+    mt:collectedOn "2026-12-01T07:52:46+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q216939"^^xsd:anyURI ;
+    owl:sameAs wd:Q216939 .
+

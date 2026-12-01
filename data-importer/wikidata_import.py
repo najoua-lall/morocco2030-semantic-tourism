@@ -11,6 +11,7 @@ Usage :
 Remplacer example.org par votre espace de noms (comme dans l'ontologie).
 """
 import sys
+import time
 import re
 import unicodedata
 import datetime
@@ -21,7 +22,7 @@ ENDPOINT = "https://query.wikidata.org/sparql"
 HEADERS = {
     "Accept": "application/sparql-results+json",
     # Wikidata demande un User-Agent identifiable : mettez vos infos.
-    "User-Agent": "Morocco2030SemanticTourism/0.1 (projet universitaire; contact: votre-email)",
+    "User-Agent": "Morocco2030SemanticTourism/0.1 (projet universitaire; contact: ton-email@exemple.com)",
 }
 
 MT = Namespace("http://example.org/morocco2030/ontology#")
@@ -41,7 +42,8 @@ CLASS_MAP = [
 QUERY = """
 SELECT ?city ?item ?label ?cls ?coord ?desc WHERE {
   ?city rdfs:label "CITY_NAME"@fr ;
-        wdt:P31/wdt:P279* wd:Q486972 .
+        wdt:P31/wdt:P279* wd:Q486972 ;
+        wdt:P17 wd:Q1028 .   # pays = Maroc (évite les homonymes, ex. Rabat à Malte)
   VALUES ?cls { wd:Q33506 wd:Q483110 wd:Q4989906 wd:Q570116 }
   ?item wdt:P131+ ?city ;
         wdt:P31/wdt:P279* ?cls ;
@@ -68,19 +70,33 @@ def parse_point(wkt):
     return (float(m.group(2)), float(m.group(1))) if m else None  # lat, lon
 
 
+def fetch_rows(query, attempts=4):
+    """Interroge Wikidata ; réessaie si le serveur est surchargé (429, 502, 503, 504)."""
+    for n in range(1, attempts + 1):
+        try:
+            resp = requests.get(ENDPOINT, params={"query": query, "format": "json"},
+                                headers=HEADERS, timeout=90)
+            if resp.status_code in (429, 502, 503, 504):
+                raise requests.HTTPError(f"HTTP {resp.status_code}", response=resp)
+            resp.raise_for_status()
+            return resp.json()["results"]["bindings"]
+        except (requests.HTTPError, requests.ConnectionError, requests.Timeout) as e:
+            if n == attempts:
+                raise
+            wait = 10 * n
+            print(f"  tentative {n} échouée ({e}) ; nouvel essai dans {wait} s")
+            time.sleep(wait)
+
+
 def main():
     city_name = sys.argv[1] if len(sys.argv) > 1 else "Meknès"
     out = sys.argv[2] if len(sys.argv) > 2 else "wikidata.ttl"
 
-    resp = requests.get(
-        ENDPOINT,
-        params={"query": QUERY.replace("CITY_NAME", city_name), "format": "json"},
-        headers=HEADERS,
-        timeout=90,
-    )
-    resp.raise_for_status()
-    rows = resp.json()["results"]["bindings"]
+    rows = fetch_rows(QUERY.replace("CITY_NAME", city_name))
     print(f"{len(rows)} lignes reçues de Wikidata")
+    if not rows:
+        print("Aucun résultat : fichier non créé (vérifier le nom exact de la ville dans Wikidata).")
+        return
 
     g = Graph()
     for p, ns in [("mt", MT), ("mtr", MTR), ("schema", SCHEMA), ("wd", WD), ("owl", OWL), ("voc", VOC)]:
@@ -104,7 +120,8 @@ def main():
         r = e["row"]
         label = r["label"]["value"]
         cls_uri, kind = next((u, k) for c, u, k in CLASS_MAP if c == e["cls"])
-        uri = MTR[f"{kind}/{slug(label)}"]
+        # L'identifiant Wikidata rend l'URI unique (deux "Mosquée" ne fusionnent plus).
+        uri = MTR[f"{kind}/{slug(label)}-{item}"]
 
         g.add((uri, RDF.type, cls_uri))
         g.add((uri, RDFS.label, Literal(label, lang="fr")))

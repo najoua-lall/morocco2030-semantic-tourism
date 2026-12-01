@@ -1,0 +1,121 @@
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/monument/CimetriereChretienDeTetouan-Q107286527> a mt:Monument ;
+    rdfs:label "Cimetriére Chrétien de Tétouan"@fr ;
+    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q107286527"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q107286527> ;
+    owl:sameAs wd:Q107286527 .
+
+<http://example.org/morocco2030/resource/monument/MausoleeDeSidiAliElMandri-Q136676482> a mt:Monument ;
+    rdfs:label "Mausolée de Sidi Ali El Mandri"@fr ;
+    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q136676482"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q136676482> ;
+    owl:sameAs wd:Q136676482 .
+
+<http://example.org/morocco2030/resource/museum/CentreDArtModerneDeTetouan-Q51123550> a mt:Museum ;
+    rdfs:label "Centre d'art moderne de Tétouan"@fr ;
+    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q51123550"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q51123550> ;
+    owl:sameAs wd:Q51123550 .
+
+<http://example.org/morocco2030/resource/museum/MedersaLoukach-Q103843205> a mt:Museum ;
+    rdfs:label "Medersa Loukach"@fr ;
+    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q103843205"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q103843205> ;
+    owl:sameAs wd:Q103843205 .
+
+<http://example.org/morocco2030/resource/museum/MuseeArcheologiqueDeTetouan-Q16335733> a mt:Museum ;
+    rdfs:label "musée Archéologique de Tétouan"@fr ;
+    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q16335733"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q16335733> ;
+    owl:sameAs wd:Q16335733 .
+
+<http://example.org/morocco2030/resource/museum/MuseeBabElOqla-Q64956001> a mt:Museum ;
+    rdfs:label "musée Bab el Oqla"@fr ;
+    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q64956001"^^xsd:anyURI ;
+    schema1:description "musée d'ethnographie à Tétouan"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q64956001> ;
+    owl:sameAs wd:Q64956001 .
+
+<http://example.org/morocco2030/resource/stadium/StadeSaniatRmel-Q1144931> a mt:Stadium ;
+    rdfs:label "stade Saniat-Rmel"@fr ;
+    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q1144931"^^xsd:anyURI ;
+    schema1:description "bâtiment en Afrique"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q1144931> ;
+    owl:sameAs wd:Q1144931 .
+
+<http://example.org/morocco2030/resource/stadium/StadeTetouan-Q28269730> a mt:Stadium ;
+    rdfs:label "stade Tétouan"@fr ;
+    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q28269730"^^xsd:anyURI ;
+    schema1:description "bâtiment au Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q28269730> ;
+    owl:sameAs wd:Q28269730 .
+
+<http://example.org/morocco2030/resource/geo/Q103843205> a schema1:GeoCoordinates ;
+    schema1:latitude 35.57145 ;
+    schema1:longitude -5.367656 .
+
+<http://example.org/morocco2030/resource/geo/Q107286527> a schema1:GeoCoordinates ;
+    schema1:latitude 35.575028 ;
+    schema1:longitude -5.377219 .
+
+<http://example.org/morocco2030/resource/geo/Q1144931> a schema1:GeoCoordinates ;
+    schema1:latitude 35.5725 ;
+    schema1:longitude -5.348611 .
+
+<http://example.org/morocco2030/resource/geo/Q136676482> a schema1:GeoCoordinates ;
+    schema1:latitude 35.573983333 ;
+    schema1:longitude -5.367994444 .
+
+<http://example.org/morocco2030/resource/geo/Q16335733> a schema1:GeoCoordinates ;
+    schema1:latitude 35.57069444 ;
+    schema1:longitude -5.37069444 .
+
+<http://example.org/morocco2030/resource/geo/Q28269730> a schema1:GeoCoordinates ;
+    schema1:latitude 35.6454746 ;
+    schema1:longitude -5.3343773 .
+
+<http://example.org/morocco2030/resource/geo/Q51123550> a schema1:GeoCoordinates ;
+    schema1:latitude 35.566409 ;
+    schema1:longitude -5.366957 .
+
+<http://example.org/morocco2030/resource/geo/Q64956001> a schema1:GeoCoordinates ;
+    schema1:latitude 35.570297281 ;
+    schema1:longitude -5.363957233 .
+
+<http://example.org/morocco2030/resource/city/Tetouan> a mt:City ;
+    rdfs:label "Tétouan"@fr ;
+    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q185157"^^xsd:anyURI ;
+    owl:sameAs wd:Q185157 .
+

@@ -1,0 +1,28 @@
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/museum/SynagogueBetKnesset-Q103826502> a mt:Museum ;
+    rdfs:label "synagogue Bet Knesset"@fr ;
+    mt:collectedOn "2026-12-01T07:53:00+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Ouarzazate> ;
+    mt:source "https://www.wikidata.org/wiki/Q103826502"^^xsd:anyURI ;
+    schema1:description "ancienne synagogue à Ouarzazate"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q103826502> ;
+    owl:sameAs wd:Q103826502 .
+
+<http://example.org/morocco2030/resource/city/Ouarzazate> a mt:City ;
+    rdfs:label "Ouarzazate"@fr ;
+    mt:collectedOn "2026-12-01T07:53:00+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q505208"^^xsd:anyURI ;
+    owl:sameAs wd:Q505208 .
+
+<http://example.org/morocco2030/resource/geo/Q103826502> a schema1:GeoCoordinates ;
+    schema1:latitude 30.91949325 ;
+    schema1:longitude -6.8979697 .
+

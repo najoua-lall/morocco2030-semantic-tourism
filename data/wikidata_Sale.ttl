@@ -1,0 +1,56 @@
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/monument/MausoleeDeSidiMoussa-Q67195360> a mt:Monument ;
+    rdfs:label "Mausolée de Sidi Moussa"@fr ;
+    mt:collectedOn "2026-12-01T07:54:51+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Sale> ;
+    mt:source "https://www.wikidata.org/wiki/Q67195360"^^xsd:anyURI ;
+    schema1:description "site du patrimoine culturel marocain"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q67195360> ;
+    owl:sameAs wd:Q67195360 .
+
+<http://example.org/morocco2030/resource/museum/MuseeDeLAbeilleVivante-Q85611643> a mt:Museum ;
+    rdfs:label "Musée de l'abeille vivante"@fr ;
+    mt:collectedOn "2026-12-01T07:54:51+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Sale> ;
+    mt:source "https://www.wikidata.org/wiki/Q85611643"^^xsd:anyURI ;
+    schema1:description "musée à Salé, Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q85611643> ;
+    owl:sameAs wd:Q85611643 .
+
+<http://example.org/morocco2030/resource/stadium/StadeBoubkerAmmar-Q2325838> a mt:Stadium ;
+    rdfs:label "stade Boubker-Ammar"@fr ;
+    mt:collectedOn "2026-12-01T07:54:51+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Sale> ;
+    mt:source "https://www.wikidata.org/wiki/Q2325838"^^xsd:anyURI ;
+    schema1:description "bâtiment au Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q2325838> ;
+    owl:sameAs wd:Q2325838 .
+
+<http://example.org/morocco2030/resource/geo/Q2325838> a schema1:GeoCoordinates ;
+    schema1:latitude 34.03307 ;
+    schema1:longitude -6.797184 .
+
+<http://example.org/morocco2030/resource/geo/Q67195360> a schema1:GeoCoordinates ;
+    schema1:latitude 34.059704 ;
+    schema1:longitude -6.817521 .
+
+<http://example.org/morocco2030/resource/geo/Q85611643> a schema1:GeoCoordinates ;
+    schema1:latitude 34.020273 ;
+    schema1:longitude -6.799845 .
+
+<http://example.org/morocco2030/resource/city/Sale> a mt:City ;
+    rdfs:label "Salé"@fr ;
+    mt:collectedOn "2026-12-01T07:54:51+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q466046"^^xsd:anyURI ;
+    owl:sameAs wd:Q466046 .
+

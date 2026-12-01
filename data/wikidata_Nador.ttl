@@ -1,0 +1,42 @@
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/stadium/SalleDeNador-Q3469903> a mt:Stadium ;
+    rdfs:label "salle de Nador"@fr ;
+    mt:collectedOn "2026-12-01T07:56:13+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Nador> ;
+    mt:source "https://www.wikidata.org/wiki/Q3469903"^^xsd:anyURI ;
+    schema1:description "stade de basketball au Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3469903> ;
+    owl:sameAs wd:Q3469903 .
+
+<http://example.org/morocco2030/resource/stadium/StadeMunicipalDeNador-Q3496179> a mt:Stadium ;
+    rdfs:label "stade municipal de Nador"@fr ;
+    mt:collectedOn "2026-12-01T07:56:13+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Nador> ;
+    mt:source "https://www.wikidata.org/wiki/Q3496179"^^xsd:anyURI ;
+    schema1:description "bâtiment au Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3496179> ;
+    owl:sameAs wd:Q3496179 .
+
+<http://example.org/morocco2030/resource/geo/Q3469903> a schema1:GeoCoordinates ;
+    schema1:latitude 35.1042 ;
+    schema1:longitude -2.5551 .
+
+<http://example.org/morocco2030/resource/geo/Q3496179> a schema1:GeoCoordinates ;
+    schema1:latitude 35.17696 ;
+    schema1:longitude -2.92143 .
+
+<http://example.org/morocco2030/resource/city/Nador> a mt:City ;
+    rdfs:label "Nador"@fr ;
+    mt:collectedOn "2026-12-01T07:56:13+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q824594"^^xsd:anyURI ;
+    owl:sameAs wd:Q824594 .
+

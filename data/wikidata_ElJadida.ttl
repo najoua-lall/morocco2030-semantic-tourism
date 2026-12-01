@@ -1,0 +1,41 @@
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/museum/MuseeDeLaResistance-Q43282103> a mt:Museum ;
+    rdfs:label "musée de la Résistance"@fr ;
+    mt:collectedOn "2026-12-01T07:55:20+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/ElJadida> ;
+    mt:source "https://www.wikidata.org/wiki/Q43282103"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q43282103> ;
+    owl:sameAs wd:Q43282103 .
+
+<http://example.org/morocco2030/resource/stadium/StadeBenAhmedElAbdi-Q3495540> a mt:Stadium ;
+    rdfs:label "stade Ben-Ahmed-El-Abdi"@fr ;
+    mt:collectedOn "2026-12-01T07:55:20+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/ElJadida> ;
+    mt:source "https://www.wikidata.org/wiki/Q3495540"^^xsd:anyURI ;
+    schema1:description "bâtiment au Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3495540> ;
+    owl:sameAs wd:Q3495540 .
+
+<http://example.org/morocco2030/resource/geo/Q3495540> a schema1:GeoCoordinates ;
+    schema1:latitude 33.2416 ;
+    schema1:longitude -8.49327 .
+
+<http://example.org/morocco2030/resource/geo/Q43282103> a schema1:GeoCoordinates ;
+    schema1:latitude 33.251582 ;
+    schema1:longitude -8.500982 .
+
+<http://example.org/morocco2030/resource/city/ElJadida> a mt:City ;
+    rdfs:label "El Jadida"@fr ;
+    mt:collectedOn "2026-12-01T07:55:20+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q219583"^^xsd:anyURI ;
+    owl:sameAs wd:Q219583 .
+

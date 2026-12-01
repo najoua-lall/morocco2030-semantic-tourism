@@ -1,0 +1,42 @@
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/stadium/SalleDu3Mars-Q3469922> a mt:Stadium ;
+    rdfs:label "salle du 3 mars"@fr ;
+    mt:collectedOn "2026-12-01T07:55:40+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/AlHoceima> ;
+    mt:source "https://www.wikidata.org/wiki/Q3469922"^^xsd:anyURI ;
+    schema1:description "salle de basket-ball"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3469922> ;
+    owl:sameAs wd:Q3469922 .
+
+<http://example.org/morocco2030/resource/stadium/StadeMimounAlArsi-Q3495776> a mt:Stadium ;
+    rdfs:label "stade Mimoun-Al-Arsi"@fr ;
+    mt:collectedOn "2026-12-01T07:55:40+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/AlHoceima> ;
+    mt:source "https://www.wikidata.org/wiki/Q3495776"^^xsd:anyURI ;
+    schema1:description "bâtiment au Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3495776> ;
+    owl:sameAs wd:Q3495776 .
+
+<http://example.org/morocco2030/resource/geo/Q3469922> a schema1:GeoCoordinates ;
+    schema1:latitude 35.149722222 ;
+    schema1:longitude -3.56 .
+
+<http://example.org/morocco2030/resource/geo/Q3495776> a schema1:GeoCoordinates ;
+    schema1:latitude 35.246944 ;
+    schema1:longitude -3.933333 .
+
+<http://example.org/morocco2030/resource/city/AlHoceima> a mt:City ;
+    rdfs:label "Al Hoceïma"@fr ;
+    mt:collectedOn "2026-12-01T07:55:40+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q310350"^^xsd:anyURI ;
+    owl:sameAs wd:Q310350 .
+

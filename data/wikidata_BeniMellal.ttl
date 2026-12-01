@@ -1,0 +1,28 @@
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/stadium/StadeDHonneurDeBeniMellal-Q3495955> a mt:Stadium ;
+    rdfs:label "stade d'honneur de Beni Mellal"@fr ;
+    mt:collectedOn "2026-12-01T07:54:27+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/BeniMellal> ;
+    mt:source "https://www.wikidata.org/wiki/Q3495955"^^xsd:anyURI ;
+    schema1:description "bâtiment au Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3495955> ;
+    owl:sameAs wd:Q3495955 .
+
+<http://example.org/morocco2030/resource/city/BeniMellal> a mt:City ;
+    rdfs:label "Béni Mellal"@fr ;
+    mt:collectedOn "2026-12-01T07:54:27+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q817279"^^xsd:anyURI ;
+    owl:sameAs wd:Q817279 .
+
+<http://example.org/morocco2030/resource/geo/Q3495955> a schema1:GeoCoordinates ;
+    schema1:latitude 32.3394 ;
+    schema1:longitude -6.36083 .
+

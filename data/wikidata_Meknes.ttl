@@ -1,0 +1,69 @@
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/monument/MausoleeDeMoulayIsmail-Q3301845> a mt:Monument ;
+    rdfs:label "mausolée de Moulay Ismail"@fr ;
+    mt:collectedOn "2026-12-01T07:51:12+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Meknes> ;
+    mt:source "https://www.wikidata.org/wiki/Q3301845"^^xsd:anyURI ;
+    schema1:description "bâtiment en Afrique"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3301845> ;
+    owl:sameAs wd:Q3301845 .
+
+<http://example.org/morocco2030/resource/museum/MuseeDeLaPoterieDeMeknes-Q83544800> a mt:Museum ;
+    rdfs:label "Musée de la poterie de Meknès"@fr ;
+    mt:collectedOn "2026-12-01T07:51:12+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Meknes> ;
+    mt:source "https://www.wikidata.org/wiki/Q83544800"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q83544800> ;
+    owl:sameAs wd:Q83544800 .
+
+<http://example.org/morocco2030/resource/museum/PalaisDarJamai-Q3360852> a mt:Museum ;
+    rdfs:label "palais Dar Jamai"@fr ;
+    mt:collectedOn "2026-12-01T07:51:12+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Meknes> ;
+    mt:source "https://www.wikidata.org/wiki/Q3360852"^^xsd:anyURI ;
+    schema1:description "site du patrimoine culturel marocain"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3360852> ;
+    owl:sameAs wd:Q3360852 .
+
+<http://example.org/morocco2030/resource/stadium/StadeDHonneurDeMeknes-Q3495960> a mt:Stadium ;
+    rdfs:label "stade d'honneur de Meknès"@fr ;
+    mt:collectedOn "2026-12-01T07:51:12+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Meknes> ;
+    mt:source "https://www.wikidata.org/wiki/Q3495960"^^xsd:anyURI ;
+    schema1:description "le terrain historique du CODM Meknès."@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3495960> ;
+    owl:sameAs wd:Q3495960 .
+
+<http://example.org/morocco2030/resource/geo/Q3301845> a schema1:GeoCoordinates ;
+    schema1:latitude 33.890821 ;
+    schema1:longitude -5.563315 .
+
+<http://example.org/morocco2030/resource/geo/Q3360852> a schema1:GeoCoordinates ;
+    schema1:latitude 33.893767 ;
+    schema1:longitude -5.566557 .
+
+<http://example.org/morocco2030/resource/geo/Q3495960> a schema1:GeoCoordinates ;
+    schema1:latitude 33.8915 ;
+    schema1:longitude -5.53957 .
+
+<http://example.org/morocco2030/resource/geo/Q83544800> a schema1:GeoCoordinates ;
+    schema1:latitude 33.887500785 ;
+    schema1:longitude -5.567562519 .
+
+<http://example.org/morocco2030/resource/city/Meknes> a mt:City ;
+    rdfs:label "Meknès"@fr ;
+    mt:collectedOn "2026-12-01T07:51:12+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q178663"^^xsd:anyURI ;
+    owl:sameAs wd:Q178663 .
+

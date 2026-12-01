@@ -1,0 +1,109 @@
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/monument/MausoleeDIbnBattuta-Q125556606> a mt:Monument ;
+    rdfs:label "Mausolée d'Ibn Battuta"@fr ;
+    mt:collectedOn "2026-12-01T07:52:25+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tanger> ;
+    mt:source "https://www.wikidata.org/wiki/Q125556606"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q125556606> ;
+    owl:sameAs wd:Q125556606 .
+
+<http://example.org/morocco2030/resource/museum/GalerieDArtContemporainMohamedDrissi-Q6940815> a mt:Museum ;
+    rdfs:label "galerie d'Art contemporain Mohamed-Drissi"@fr ;
+    mt:collectedOn "2026-12-01T07:52:25+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tanger> ;
+    mt:source "https://www.wikidata.org/wiki/Q6940815"^^xsd:anyURI ;
+    schema1:description "musée marocain"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q6940815> ;
+    owl:sameAs wd:Q6940815 .
+
+<http://example.org/morocco2030/resource/museum/MuseeDeCarmenMacein-Q6943589> a mt:Museum ;
+    rdfs:label "Musée de Carmen-Macein"@fr ;
+    mt:collectedOn "2026-12-01T07:52:25+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tanger> ;
+    mt:source "https://www.wikidata.org/wiki/Q6943589"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q6943589> ;
+    owl:sameAs wd:Q6943589 .
+
+<http://example.org/morocco2030/resource/museum/MuseeForbesDeTanger-Q2106840> a mt:Museum ;
+    rdfs:label "musée Forbes de Tanger"@fr ;
+    mt:collectedOn "2026-12-01T07:52:25+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tanger> ;
+    mt:source "https://www.wikidata.org/wiki/Q2106840"^^xsd:anyURI ;
+    schema1:description "musée au Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q2106840> ;
+    owl:sameAs wd:Q2106840 .
+
+<http://example.org/morocco2030/resource/museum/MuseeLaKasbah-Q3330628> a mt:Museum ;
+    rdfs:label "musée la Kasbah"@fr ;
+    mt:collectedOn "2026-12-01T07:52:25+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tanger> ;
+    mt:source "https://www.wikidata.org/wiki/Q3330628"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3330628> ;
+    owl:sameAs wd:Q3330628 .
+
+<http://example.org/morocco2030/resource/stadium/GrandStadeDeTanger-Q3107495> a mt:Stadium ;
+    rdfs:label "Grand Stade de Tanger"@fr ;
+    mt:collectedOn "2026-12-01T07:52:25+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tanger> ;
+    mt:source "https://www.wikidata.org/wiki/Q3107495"^^xsd:anyURI ;
+    schema1:description "stade de football au Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3107495> ;
+    owl:sameAs wd:Q3107495 .
+
+<http://example.org/morocco2030/resource/stadium/StadeDeMarchan-Q961623> a mt:Stadium ;
+    rdfs:label "stade de Marchan"@fr ;
+    mt:collectedOn "2026-12-01T07:52:25+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tanger> ;
+    mt:source "https://www.wikidata.org/wiki/Q961623"^^xsd:anyURI ;
+    schema1:description "bâtiment en Afrique"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q961623> ;
+    owl:sameAs wd:Q961623 .
+
+<http://example.org/morocco2030/resource/geo/Q125556606> a schema1:GeoCoordinates ;
+    schema1:latitude 35.787336111 ;
+    schema1:longitude -5.813683333 .
+
+<http://example.org/morocco2030/resource/geo/Q2106840> a schema1:GeoCoordinates ;
+    schema1:latitude 35.79138611 ;
+    schema1:longitude -5.82485833 .
+
+<http://example.org/morocco2030/resource/geo/Q3107495> a schema1:GeoCoordinates ;
+    schema1:latitude 35.741211 ;
+    schema1:longitude -5.858105 .
+
+<http://example.org/morocco2030/resource/geo/Q3330628> a schema1:GeoCoordinates ;
+    schema1:latitude 35.7882006 ;
+    schema1:longitude -5.8123369 .
+
+<http://example.org/morocco2030/resource/geo/Q6940815> a schema1:GeoCoordinates ;
+    schema1:latitude 35.78222222 ;
+    schema1:longitude -5.815 .
+
+<http://example.org/morocco2030/resource/geo/Q6943589> a schema1:GeoCoordinates ;
+    schema1:latitude 35.787896 ;
+    schema1:longitude -5.811783 .
+
+<http://example.org/morocco2030/resource/geo/Q961623> a schema1:GeoCoordinates ;
+    schema1:latitude 35.78944444 ;
+    schema1:longitude -5.82222222 .
+
+<http://example.org/morocco2030/resource/city/Tanger> a mt:City ;
+    rdfs:label "Tanger"@fr ;
+    mt:collectedOn "2026-12-01T07:52:25+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q126148"^^xsd:anyURI ;
+    owl:sameAs wd:Q126148 .
+

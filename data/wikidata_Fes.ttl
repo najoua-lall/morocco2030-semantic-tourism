@@ -1,0 +1,137 @@
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/monument/KasbahDeTamdart-Q85773732> a mt:Monument ;
+    rdfs:label "Kasbah de Tamdart"@fr ;
+    mt:collectedOn "2026-12-01T07:51:30+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Fes> ;
+    mt:source "https://www.wikidata.org/wiki/Q85773732"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q85773732> ;
+    owl:sameAs wd:Q85773732 .
+
+<http://example.org/morocco2030/resource/monument/MosqueeElOued-Q15845487> a mt:Monument ;
+    rdfs:label "mosquée El-Oued"@fr ;
+    mt:collectedOn "2026-12-01T07:51:30+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Fes> ;
+    mt:source "https://www.wikidata.org/wiki/Q15845487"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q15845487> ;
+    owl:sameAs wd:Q15845487 .
+
+<http://example.org/morocco2030/resource/monument/SeqqaiaNejarine-Q58976714> a mt:Monument ;
+    rdfs:label "Seqqaïa Nejarine"@fr ;
+    mt:collectedOn "2026-12-01T07:51:30+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Fes> ;
+    mt:source "https://www.wikidata.org/wiki/Q58976714"^^xsd:anyURI ;
+    schema1:description "site du patrimoine culturel marocain"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q58976714> ;
+    owl:sameAs wd:Q58976714 .
+
+<http://example.org/morocco2030/resource/monument/TombeauxDesMerinides-Q9276395> a mt:Monument ;
+    rdfs:label "Tombeaux des mérinides"@fr ;
+    mt:collectedOn "2026-12-01T07:51:30+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Fes> ;
+    mt:source "https://www.wikidata.org/wiki/Q9276395"^^xsd:anyURI ;
+    schema1:description "site du patrimoine culturel marocain"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q9276395> ;
+    owl:sameAs wd:Q9276395 .
+
+<http://example.org/morocco2030/resource/museum/FondoukAlNajjariyyin-Q609167> a mt:Museum ;
+    rdfs:label "Fondouk al-Najjariyyin"@fr ;
+    mt:collectedOn "2026-12-01T07:51:30+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Fes> ;
+    mt:source "https://www.wikidata.org/wiki/Q609167"^^xsd:anyURI ;
+    schema1:description "site du patrimoine culturel marocain"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q609167> ;
+    owl:sameAs wd:Q609167 .
+
+<http://example.org/morocco2030/resource/museum/MuseeDesArmesDuBorjNord-Q83544167> a mt:Museum ;
+    rdfs:label "musée des armes du Borj Nord"@fr ;
+    mt:collectedOn "2026-12-01T07:51:30+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Fes> ;
+    mt:source "https://www.wikidata.org/wiki/Q83544167"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q83544167> ;
+    owl:sameAs wd:Q83544167 .
+
+<http://example.org/morocco2030/resource/museum/MuseeDuBatha-Q3330322> a mt:Museum ;
+    rdfs:label "musée du Batha"@fr ;
+    mt:collectedOn "2026-12-01T07:51:30+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Fes> ;
+    mt:source "https://www.wikidata.org/wiki/Q3330322"^^xsd:anyURI ;
+    schema1:description "site du patrimoine culturel marocain"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3330322> ;
+    owl:sameAs wd:Q3330322 .
+
+<http://example.org/morocco2030/resource/stadium/ComplexeSportifDeFes-Q1479283> a mt:Stadium ;
+    rdfs:label "complexe sportif de Fès"@fr ;
+    mt:collectedOn "2026-12-01T07:51:30+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Fes> ;
+    mt:source "https://www.wikidata.org/wiki/Q1479283"^^xsd:anyURI ;
+    schema1:description "bâtiment en Afrique"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q1479283> ;
+    owl:sameAs wd:Q1479283 .
+
+<http://example.org/morocco2030/resource/stadium/StadeHassanIi-Q2410882> a mt:Stadium ;
+    rdfs:label "stade Hassan-II"@fr ;
+    mt:collectedOn "2026-12-01T07:51:30+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Fes> ;
+    mt:source "https://www.wikidata.org/wiki/Q2410882"^^xsd:anyURI ;
+    schema1:description "bâtiment au Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q2410882> ;
+    owl:sameAs wd:Q2410882 .
+
+<http://example.org/morocco2030/resource/geo/Q1479283> a schema1:GeoCoordinates ;
+    schema1:latitude 34.00283 ;
+    schema1:longitude -4.968851 .
+
+<http://example.org/morocco2030/resource/geo/Q15845487> a schema1:GeoCoordinates ;
+    schema1:latitude 34.062666666 ;
+    schema1:longitude -4.969361111 .
+
+<http://example.org/morocco2030/resource/geo/Q2410882> a schema1:GeoCoordinates ;
+    schema1:latitude 34.0478 ;
+    schema1:longitude -4.99934 .
+
+<http://example.org/morocco2030/resource/geo/Q3330322> a schema1:GeoCoordinates ;
+    schema1:latitude 34.060583333 ;
+    schema1:longitude -4.982722222 .
+
+<http://example.org/morocco2030/resource/geo/Q58976714> a schema1:GeoCoordinates ;
+    schema1:latitude 34.064827471 ;
+    schema1:longitude -4.975760872 .
+
+<http://example.org/morocco2030/resource/geo/Q609167> a schema1:GeoCoordinates ;
+    schema1:latitude 34.064861111 ;
+    schema1:longitude -4.975861111 .
+
+<http://example.org/morocco2030/resource/geo/Q83544167> a schema1:GeoCoordinates ;
+    schema1:latitude 34.067238 ;
+    schema1:longitude -4.985019 .
+
+<http://example.org/morocco2030/resource/geo/Q85773732> a schema1:GeoCoordinates ;
+    schema1:latitude 34.06125 ;
+    schema1:longitude -4.9635 .
+
+<http://example.org/morocco2030/resource/geo/Q9276395> a schema1:GeoCoordinates ;
+    schema1:latitude 34.069722 ;
+    schema1:longitude -4.979167 .
+
+<http://example.org/morocco2030/resource/city/Fes> a mt:City ;
+    rdfs:label "Fès"@fr ;
+    mt:collectedOn "2026-12-01T07:51:30+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q80985"^^xsd:anyURI ;
+    owl:sameAs wd:Q80985 .
+

@@ -1,0 +1,42 @@
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/stadium/StadeMoulayRachid-Q3495777> a mt:Stadium ;
+    rdfs:label "stade Moulay-Rachid"@fr ;
+    mt:collectedOn "2026-12-01T07:54:00+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Laayoune> ;
+    mt:source "https://www.wikidata.org/wiki/Q3495777"^^xsd:anyURI ;
+    schema1:description "bâtiment au Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3495777> ;
+    owl:sameAs wd:Q3495777 .
+
+<http://example.org/morocco2030/resource/stadium/StadeSheikhMohamedLaghdaf-Q2742243> a mt:Stadium ;
+    rdfs:label "stade Sheikh-Mohamed-Laghdaf"@fr ;
+    mt:collectedOn "2026-12-01T07:54:00+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Laayoune> ;
+    mt:source "https://www.wikidata.org/wiki/Q2742243"^^xsd:anyURI ;
+    schema1:description "stade de football au Sahara Occidental"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q2742243> ;
+    owl:sameAs wd:Q2742243 .
+
+<http://example.org/morocco2030/resource/geo/Q2742243> a schema1:GeoCoordinates ;
+    schema1:latitude 27.1462 ;
+    schema1:longitude -13.1918 .
+
+<http://example.org/morocco2030/resource/geo/Q3495777> a schema1:GeoCoordinates ;
+    schema1:latitude 27.1463 ;
+    schema1:longitude -13.1924 .
+
+<http://example.org/morocco2030/resource/city/Laayoune> a mt:City ;
+    rdfs:label "Laâyoune"@fr ;
+    mt:collectedOn "2026-12-01T07:54:00+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q47837"^^xsd:anyURI ;
+    owl:sameAs wd:Q47837 .
+

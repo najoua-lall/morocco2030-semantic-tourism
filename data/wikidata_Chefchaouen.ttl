@@ -1,0 +1,27 @@
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/museum/MuseeEthnographiqueDeChefchaouen-Q12238653> a mt:Museum ;
+    rdfs:label "musée ethnographique de Chefchaouen"@fr ;
+    mt:collectedOn "2026-12-01T07:52:52+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Chefchaouen> ;
+    mt:source "https://www.wikidata.org/wiki/Q12238653"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q12238653> ;
+    owl:sameAs wd:Q12238653 .
+
+<http://example.org/morocco2030/resource/city/Chefchaouen> a mt:City ;
+    rdfs:label "Chefchaouen"@fr ;
+    mt:collectedOn "2026-12-01T07:52:52+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q676778"^^xsd:anyURI ;
+    owl:sameAs wd:Q676778 .
+
+<http://example.org/morocco2030/resource/geo/Q12238653> a schema1:GeoCoordinates ;
+    schema1:latitude 35.168824 ;
+    schema1:longitude -5.261743 .
+

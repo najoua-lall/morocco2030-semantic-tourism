@@ -1,0 +1,27 @@
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/monument/LeLionDifrane-Q120201497> a mt:Monument ;
+    rdfs:label "Le lion d’Ifrane"@fr ;
+    mt:collectedOn "2026-12-01T07:54:37+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Ifrane> ;
+    mt:source "https://www.wikidata.org/wiki/Q120201497"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q120201497> ;
+    owl:sameAs wd:Q120201497 .
+
+<http://example.org/morocco2030/resource/city/Ifrane> a mt:City ;
+    rdfs:label "Ifrane"@fr ;
+    mt:collectedOn "2026-12-01T07:54:37+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q1001887"^^xsd:anyURI ;
+    owl:sameAs wd:Q1001887 .
+
+<http://example.org/morocco2030/resource/geo/Q120201497> a schema1:GeoCoordinates ;
+    schema1:latitude 33.528564444 ;
+    schema1:longitude -5.106256 .
+

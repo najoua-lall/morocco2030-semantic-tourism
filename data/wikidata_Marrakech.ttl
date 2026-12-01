@@ -1,0 +1,355 @@
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/monument/FontaineBabDoukkala-Q58974452> a mt:Monument ;
+    rdfs:label "fontaine Bab Doukkala"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q58974452"^^xsd:anyURI ;
+    schema1:description "site du patrimoine culturel marocain"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q58974452> ;
+    owl:sameAs wd:Q58974452 .
+
+<http://example.org/morocco2030/resource/monument/FontaineChrobOuChouf-Q3076107> a mt:Monument ;
+    rdfs:label "fontaine chrob ou chouf"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q3076107"^^xsd:anyURI ;
+    schema1:description "site du patrimoine culturel marocain"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3076107> ;
+    owl:sameAs wd:Q3076107 .
+
+<http://example.org/morocco2030/resource/monument/FontaineMouassine-Q58974467> a mt:Monument ;
+    rdfs:label "fontaine Mouassine"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q58974467"^^xsd:anyURI ;
+    schema1:description "site du patrimoine culturel marocain"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q58974467> ;
+    owl:sameAs wd:Q58974467 .
+
+<http://example.org/morocco2030/resource/monument/KoubbaAlmoravide-Q3412514> a mt:Monument ;
+    rdfs:label "Koubba Almoravide"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q3412514"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3412514> ;
+    owl:sameAs wd:Q3412514 .
+
+<http://example.org/morocco2030/resource/monument/LaKoubbaDeLallaZohra-Q135393692> a mt:Monument ;
+    rdfs:label "La Koubba de Lalla Zohra"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q135393692"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q135393692> ;
+    owl:sameAs wd:Q135393692 .
+
+<http://example.org/morocco2030/resource/monument/MausoleeSidiYoussefBenAli-Q59094288> a mt:Monument ;
+    rdfs:label "Mausolée Sidi Youssef Ben Ali"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q59094288"^^xsd:anyURI ;
+    schema1:description "site du patrimoine culturel marocain"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q59094288> ;
+    owl:sameAs wd:Q59094288 .
+
+<http://example.org/morocco2030/resource/museum/DarElBacha-Q59956159> a mt:Museum ;
+    rdfs:label "Dar el Bacha"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q59956159"^^xsd:anyURI ;
+    schema1:description "palais à Marrakech, Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q59956159> ;
+    owl:sameAs wd:Q59956159 .
+
+<http://example.org/morocco2030/resource/museum/MaisonDeLaPhotographieDeMarrakech-Q3279792> a mt:Museum ;
+    rdfs:label "maison de la photographie de Marrakech"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q3279792"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3279792> ;
+    owl:sameAs wd:Q3279792 .
+
+<http://example.org/morocco2030/resource/museum/MuseeAman-Q86724614> a mt:Museum ;
+    rdfs:label "musée Aman"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q86724614"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q86724614> ;
+    owl:sameAs wd:Q86724614 .
+
+<http://example.org/morocco2030/resource/museum/MuseeBerbere-Q30081497> a mt:Museum ;
+    rdfs:label "musée Berbère"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q30081497"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q30081497> ;
+    owl:sameAs wd:Q30081497 .
+
+<http://example.org/morocco2030/resource/museum/MuseeDArtContemporainAfricainAlMaaden-Q18578018> a mt:Museum ;
+    rdfs:label "musée d'art contemporain africain Al-Maaden"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q18578018"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q18578018> ;
+    owl:sameAs wd:Q18578018 .
+
+<http://example.org/morocco2030/resource/museum/MuseeDArtIslamiqueDeMarrakech-Q3329633> a mt:Museum ;
+    rdfs:label "musée d'Art islamique de Marrakech"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q3329633"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3329633> ;
+    owl:sameAs wd:Q3329633 .
+
+<http://example.org/morocco2030/resource/museum/MuseeDarSiSaid-Q3329122> a mt:Museum ;
+    rdfs:label "musée Dar Si Said"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q3329122"^^xsd:anyURI ;
+    schema1:description "musée à Marrakech"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3329122> ;
+    owl:sameAs wd:Q3329122 .
+
+<http://example.org/morocco2030/resource/museum/MuseeDeLArtDeVivre-Q128799374> a mt:Museum ;
+    rdfs:label "Musée de l'Art de Vivre"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q128799374"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q128799374> ;
+    owl:sameAs wd:Q128799374 .
+
+<http://example.org/morocco2030/resource/museum/MuseeDeLaPalmeraie-Q3329934> a mt:Museum ;
+    rdfs:label "musée de la Palmeraie"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q3329934"^^xsd:anyURI ;
+    schema1:description "musée d'art contemporain à Marrakech (Maroc)"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3329934> ;
+    owl:sameAs wd:Q3329934 .
+
+<http://example.org/morocco2030/resource/museum/MuseeDeMarrakech-Q3090631> a mt:Museum ;
+    rdfs:label "musée de Marrakech"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q3090631"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3090631> ;
+    owl:sameAs wd:Q3090631 .
+
+<http://example.org/morocco2030/resource/museum/MuseeDeMouassine-Q96394004> a mt:Museum ;
+    rdfs:label "Musée de Mouassine"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q96394004"^^xsd:anyURI ;
+    schema1:description "musée marocain"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q96394004> ;
+    owl:sameAs wd:Q96394004 .
+
+<http://example.org/morocco2030/resource/museum/MuseeDesTelecommunicationsDeMarrakech-Q3330306> a mt:Museum ;
+    rdfs:label "musée des télécommunications de Marrakech"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q3330306"^^xsd:anyURI ;
+    schema1:description "musée à Marrakech, Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3330306> ;
+    owl:sameAs wd:Q3330306 .
+
+<http://example.org/morocco2030/resource/museum/MuseeTiskiwin-Q3329095> a mt:Museum ;
+    rdfs:label "musée Tiskiwin"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q3329095"^^xsd:anyURI ;
+    schema1:description "musée consacré à l'artisanat marocain situé à la ville de Marrakech"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3329095> ;
+    owl:sameAs wd:Q3329095 .
+
+<http://example.org/morocco2030/resource/museum/MuseeYvesSaintLaurentDeMarrakech-Q30727522> a mt:Museum ;
+    rdfs:label "musée Yves-Saint-Laurent de Marrakech"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q30727522"^^xsd:anyURI ;
+    schema1:description "musée dédié à la collection de Yves Saint Laurent"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q30727522> ;
+    owl:sameAs wd:Q30727522 .
+
+<http://example.org/morocco2030/resource/museum/PalaisElBahia-Q2465115> a mt:Museum ;
+    rdfs:label "palais El Bahia"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q2465115"^^xsd:anyURI ;
+    schema1:description "bâtiment au Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q2465115> ;
+    owl:sameAs wd:Q2465115 .
+
+<http://example.org/morocco2030/resource/stadium/StadeDeMarrakech-Q1578430> a mt:Stadium ;
+    rdfs:label "Stade de Marrakech"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q1578430"^^xsd:anyURI ;
+    schema1:description "stade de football et d'athlétisme au Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q1578430> ;
+    owl:sameAs wd:Q1578430 .
+
+<http://example.org/morocco2030/resource/stadium/StadeDu20Aout-Q3496072> a mt:Stadium ;
+    rdfs:label "stade du 20-Août"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q3496072"^^xsd:anyURI ;
+    schema1:description "bâtiment en Afrique"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3496072> ;
+    owl:sameAs wd:Q3496072 .
+
+<http://example.org/morocco2030/resource/stadium/StadeElHarti-Q3495581> a mt:Stadium ;
+    rdfs:label "stade El Harti"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q3495581"^^xsd:anyURI ;
+    schema1:description "bâtiment au Maroc"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q3495581> ;
+    owl:sameAs wd:Q3495581 .
+
+<http://example.org/morocco2030/resource/stadium/StadeSidiYoussefBenAli-Q595025> a mt:Stadium ;
+    rdfs:label "stade Sidi-Youssef-Ben-Ali"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Marrakech> ;
+    mt:source "https://www.wikidata.org/wiki/Q595025"^^xsd:anyURI ;
+    schema1:description "bâtiment en Afrique"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q595025> ;
+    owl:sameAs wd:Q595025 .
+
+<http://example.org/morocco2030/resource/geo/Q128799374> a schema1:GeoCoordinates ;
+    schema1:latitude 31.63397 ;
+    schema1:longitude -7.98823 .
+
+<http://example.org/morocco2030/resource/geo/Q135393692> a schema1:GeoCoordinates ;
+    schema1:latitude 31.62479 ;
+    schema1:longitude -7.99297 .
+
+<http://example.org/morocco2030/resource/geo/Q1578430> a schema1:GeoCoordinates ;
+    schema1:latitude 31.706667 ;
+    schema1:longitude -7.980556 .
+
+<http://example.org/morocco2030/resource/geo/Q18578018> a schema1:GeoCoordinates ;
+    schema1:latitude 31.600248 ;
+    schema1:longitude -7.949915 .
+
+<http://example.org/morocco2030/resource/geo/Q2465115> a schema1:GeoCoordinates ;
+    schema1:latitude 31.62159167 ;
+    schema1:longitude -7.98223056 .
+
+<http://example.org/morocco2030/resource/geo/Q30081497> a schema1:GeoCoordinates ;
+    schema1:latitude 31.641896 ;
+    schema1:longitude -8.002919 .
+
+<http://example.org/morocco2030/resource/geo/Q30727522> a schema1:GeoCoordinates ;
+    schema1:latitude 31.642788 ;
+    schema1:longitude -8.003141 .
+
+<http://example.org/morocco2030/resource/geo/Q3076107> a schema1:GeoCoordinates ;
+    schema1:latitude 31.633554 ;
+    schema1:longitude -7.987687 .
+
+<http://example.org/morocco2030/resource/geo/Q3090631> a schema1:GeoCoordinates ;
+    schema1:latitude 31.631214 ;
+    schema1:longitude -7.986771 .
+
+<http://example.org/morocco2030/resource/geo/Q3279792> a schema1:GeoCoordinates ;
+    schema1:latitude 31.632 ;
+    schema1:longitude -7.98446 .
+
+<http://example.org/morocco2030/resource/geo/Q3329095> a schema1:GeoCoordinates ;
+    schema1:latitude 31.6222 ;
+    schema1:longitude -7.98394 .
+
+<http://example.org/morocco2030/resource/geo/Q3329122> a schema1:GeoCoordinates ;
+    schema1:latitude 31.623333333 ;
+    schema1:longitude -7.983611111 .
+
+<http://example.org/morocco2030/resource/geo/Q3329633> a schema1:GeoCoordinates ;
+    schema1:latitude 31.641929 ;
+    schema1:longitude -8.003066 .
+
+<http://example.org/morocco2030/resource/geo/Q3329934> a schema1:GeoCoordinates ;
+    schema1:latitude 31.65005 ;
+    schema1:longitude -7.946714 .
+
+<http://example.org/morocco2030/resource/geo/Q3330306> a schema1:GeoCoordinates ;
+    schema1:latitude 31.626594 ;
+    schema1:longitude -7.996615 .
+
+<http://example.org/morocco2030/resource/geo/Q3412514> a schema1:GeoCoordinates ;
+    schema1:latitude 31.6315 ;
+    schema1:longitude -7.9872 .
+
+<http://example.org/morocco2030/resource/geo/Q3495581> a schema1:GeoCoordinates ;
+    schema1:latitude 31.6277 ;
+    schema1:longitude -8.00956 .
+
+<http://example.org/morocco2030/resource/geo/Q3496072> a schema1:GeoCoordinates ;
+    schema1:latitude 31.63 ;
+    schema1:longitude -8.0 .
+
+<http://example.org/morocco2030/resource/geo/Q58974452> a schema1:GeoCoordinates ;
+    schema1:latitude 31.634106 ;
+    schema1:longitude -7.998932 .
+
+<http://example.org/morocco2030/resource/geo/Q58974467> a schema1:GeoCoordinates ;
+    schema1:latitude 31.629996 ;
+    schema1:longitude -7.989281 .
+
+<http://example.org/morocco2030/resource/geo/Q59094288> a schema1:GeoCoordinates ;
+    schema1:latitude 31.622691512 ;
+    schema1:longitude -7.972254374 .
+
+<http://example.org/morocco2030/resource/geo/Q595025> a schema1:GeoCoordinates ;
+    schema1:latitude 31.63 ;
+    schema1:longitude -8.0 .
+
+<http://example.org/morocco2030/resource/geo/Q59956159> a schema1:GeoCoordinates ;
+    schema1:latitude 31.631586 ;
+    schema1:longitude -7.992193 .
+
+<http://example.org/morocco2030/resource/geo/Q86724614> a schema1:GeoCoordinates ;
+    schema1:latitude 31.685438888 ;
+    schema1:longitude -7.994263888 .
+
+<http://example.org/morocco2030/resource/geo/Q96394004> a schema1:GeoCoordinates ;
+    schema1:latitude 31.629305555 ;
+    schema1:longitude -7.988833333 .
+
+<http://example.org/morocco2030/resource/city/Marrakech> a mt:City ;
+    rdfs:label "Marrakech"@fr ;
+    mt:collectedOn "2026-12-01T07:52:15+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q101625"^^xsd:anyURI ;
+    owl:sameAs wd:Q101625 .
+

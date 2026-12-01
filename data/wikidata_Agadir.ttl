@@ -1,0 +1,68 @@
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/museum/MuseeDeLaCultureAmazigheDAgadir-Q12238590> a mt:Museum ;
+    rdfs:label "Musée de la culture amazighe d'Agadir"@fr ;
+    mt:collectedOn "2026-12-01T07:52:36+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Agadir> ;
+    mt:source "https://www.wikidata.org/wiki/Q12238590"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q12238590> ;
+    owl:sameAs wd:Q12238590 .
+
+<http://example.org/morocco2030/resource/museum/MuseeMemoireAgadir-Q84995844> a mt:Museum ;
+    rdfs:label "musée mémoire Agadir"@fr ;
+    mt:collectedOn "2026-12-01T07:52:36+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Agadir> ;
+    mt:source "https://www.wikidata.org/wiki/Q84995844"^^xsd:anyURI ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q84995844> ;
+    owl:sameAs wd:Q84995844 .
+
+<http://example.org/morocco2030/resource/stadium/StadeAdrar-Q1579227> a mt:Stadium ;
+    rdfs:label "stade Adrar"@fr ;
+    mt:collectedOn "2026-12-01T07:52:36+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Agadir> ;
+    mt:source "https://www.wikidata.org/wiki/Q1579227"^^xsd:anyURI ;
+    schema1:description "bâtiment en Afrique"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q1579227> ;
+    owl:sameAs wd:Q1579227 .
+
+<http://example.org/morocco2030/resource/stadium/StadeAlInbiaate-Q2162256> a mt:Stadium ;
+    rdfs:label "stade Al Inbiâate"@fr ;
+    mt:collectedOn "2026-12-01T07:52:36+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Agadir> ;
+    mt:source "https://www.wikidata.org/wiki/Q2162256"^^xsd:anyURI ;
+    schema1:description "bâtiment en Afrique"@fr ;
+    schema1:geo <http://example.org/morocco2030/resource/geo/Q2162256> ;
+    owl:sameAs wd:Q2162256 .
+
+<http://example.org/morocco2030/resource/geo/Q12238590> a schema1:GeoCoordinates ;
+    schema1:latitude 30.416055 ;
+    schema1:longitude -9.596989 .
+
+<http://example.org/morocco2030/resource/geo/Q1579227> a schema1:GeoCoordinates ;
+    schema1:latitude 30.427213888 ;
+    schema1:longitude -9.540425 .
+
+<http://example.org/morocco2030/resource/geo/Q2162256> a schema1:GeoCoordinates ;
+    schema1:latitude 30.41497 ;
+    schema1:longitude -9.5956 .
+
+<http://example.org/morocco2030/resource/geo/Q84995844> a schema1:GeoCoordinates ;
+    schema1:latitude 30.424814 ;
+    schema1:longitude -9.598428 .
+
+<http://example.org/morocco2030/resource/city/Agadir> a mt:City ;
+    rdfs:label "Agadir"@fr ;
+    mt:collectedOn "2026-12-01T07:52:36+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q170525"^^xsd:anyURI ;
+    owl:sameAs wd:Q170525 .
+
