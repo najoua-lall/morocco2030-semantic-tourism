@@ -435,7 +435,7 @@ mt:SportsEvent a owl:Class ;
     rdfs:comment "Événement sportif. Aucun match ni calendrier ne doit être saisi sans source officielle."@fr , "Sports event. No match or schedule may be entered without an official source."@en .
 
 mt:Circuit a owl:Class ;
-    rdfs:subClassOf dt:Route , schema:Trip ;
+    rdfs:subClassOf dt:Tour , schema:Trip ;
     rdfs:label "Circuit touristique"@fr , "Tourist circuit"@en , "مسار سياحي"@ar ;
     rdfs:comment "Itinéraire reliant plusieurs ressources (voir mt:includesStop)."@fr , "Itinerary linking several resources (see mt:includesStop)."@en .
 
@@ -1083,7 +1083,7 @@ dt:RemarkableBuilding a owl:Class .
 
 dt:Restaurant a owl:Class .
 
-dt:Route a owl:Class .
+dt:Tour a owl:Class .
 
 dt:Spa a owl:Class .
 

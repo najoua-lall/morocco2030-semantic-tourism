@@ -1,68 +1,246 @@
+@prefix dt: <https://www.datatourisme.fr/ontology/core#> .
 @prefix mt: <http://example.org/morocco2030/ontology#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema1: <http://schema.org/> .
+@prefix schema: <http://schema.org/> .
 @prefix voc: <http://example.org/morocco2030/vocab/> .
 @prefix wd: <http://www.wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<http://example.org/morocco2030/resource/museum/MuseeDeLaCultureAmazigheDAgadir-Q12238590> a mt:Museum ;
+<http://example.org/morocco2030/resource/museum/MuseeDeLaCultureAmazigheDAgadir> a mt:Museum ;
     rdfs:label "Musée de la culture amazighe d'Agadir"@fr ;
-    mt:collectedOn "2026-12-01T07:52:36+00:00"^^xsd:dateTime ;
+    mt:collectedOn "2026-12-06T02:51:27+00:00"^^xsd:dateTime ;
     mt:fromDataset voc:Wikidata ;
     mt:locatedIn <http://example.org/morocco2030/resource/city/Agadir> ;
     mt:source "https://www.wikidata.org/wiki/Q12238590"^^xsd:anyURI ;
-    schema1:geo <http://example.org/morocco2030/resource/geo/Q12238590> ;
-    owl:sameAs wd:Q12238590 .
+    schema:geo <http://example.org/morocco2030/resource/geo/Q12238590> ;
+    schema:name "Musée de la culture amazighe d'Agadir"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q12238590> ;
+    owl:sameAs wd:Q12238590 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q12238590> .
 
-<http://example.org/morocco2030/resource/museum/MuseeMemoireAgadir-Q84995844> a mt:Museum ;
+<http://example.org/morocco2030/resource/museum/MuseeMemoireAgadir> a mt:Museum ;
     rdfs:label "musée mémoire Agadir"@fr ;
-    mt:collectedOn "2026-12-01T07:52:36+00:00"^^xsd:dateTime ;
+    mt:collectedOn "2026-12-06T02:51:27+00:00"^^xsd:dateTime ;
     mt:fromDataset voc:Wikidata ;
     mt:locatedIn <http://example.org/morocco2030/resource/city/Agadir> ;
     mt:source "https://www.wikidata.org/wiki/Q84995844"^^xsd:anyURI ;
-    schema1:geo <http://example.org/morocco2030/resource/geo/Q84995844> ;
-    owl:sameAs wd:Q84995844 .
+    schema:geo <http://example.org/morocco2030/resource/geo/Q84995844> ;
+    schema:name "musée mémoire Agadir"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q84995844> ;
+    owl:sameAs wd:Q84995844 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q84995844> .
 
-<http://example.org/morocco2030/resource/stadium/StadeAdrar-Q1579227> a mt:Stadium ;
+<http://example.org/morocco2030/resource/site/JardinDuPortugal> a mt:HeritageSite ;
+    rdfs:label "Jardin du Portugal"@fr ;
+    mt:collectedOn "2026-12-06T02:51:27+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Agadir> ;
+    mt:source "https://www.wikidata.org/wiki/Q57703822"^^xsd:anyURI ;
+    schema:description "site du patrimoine culturel marocain"@fr ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q57703822> ;
+    schema:name "Jardin du Portugal"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q57703822> ;
+    owl:sameAs wd:Q57703822 ;
+    dt:hasDescription <http://example.org/morocco2030/resource/description/Q57703822> ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q57703822> .
+
+<http://example.org/morocco2030/resource/site/JardinIbnZidoun> a mt:HeritageSite ;
+    rdfs:label "Jardin Ibn Zidoun"@fr ;
+    mt:collectedOn "2026-12-06T02:51:27+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Agadir> ;
+    mt:source "https://www.wikidata.org/wiki/Q57703739"^^xsd:anyURI ;
+    schema:description "site du patrimoine culturel marocain"@fr ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q57703739> ;
+    schema:name "Jardin Ibn Zidoun"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q57703739> ;
+    owl:sameAs wd:Q57703739 ;
+    dt:hasDescription <http://example.org/morocco2030/resource/description/Q57703739> ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q57703739> .
+
+<http://example.org/morocco2030/resource/site/KasbahDAgadir> a mt:HeritageSite ;
+    rdfs:label "Kasbah d'Agadir"@fr ;
+    mt:collectedOn "2026-12-06T02:51:27+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Agadir> ;
+    mt:source "https://www.wikidata.org/wiki/Q2065708"^^xsd:anyURI ;
+    schema:description "site du patrimoine culturel marocain"@fr ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q2065708> ;
+    schema:name "Kasbah d'Agadir"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q2065708> ;
+    owl:sameAs wd:Q2065708 ;
+    dt:hasDescription <http://example.org/morocco2030/resource/description/Q2065708> ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q2065708> .
+
+<http://example.org/morocco2030/resource/site/PhareDArhesdis> a mt:HeritageSite ;
+    rdfs:label "phare d'Arhesdis"@fr ;
+    mt:collectedOn "2026-12-06T02:51:27+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Agadir> ;
+    mt:source "https://www.wikidata.org/wiki/Q57703548"^^xsd:anyURI ;
+    schema:description "site du patrimoine culturel marocain"@fr ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q57703548> ;
+    schema:name "phare d'Arhesdis"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q57703548> ;
+    owl:sameAs wd:Q57703548 ;
+    dt:hasDescription <http://example.org/morocco2030/resource/description/Q57703548> ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q57703548> .
+
+<http://example.org/morocco2030/resource/stadium/StadeAdrar> a mt:Stadium ;
     rdfs:label "stade Adrar"@fr ;
-    mt:collectedOn "2026-12-01T07:52:36+00:00"^^xsd:dateTime ;
+    mt:collectedOn "2026-12-06T02:51:27+00:00"^^xsd:dateTime ;
     mt:fromDataset voc:Wikidata ;
     mt:locatedIn <http://example.org/morocco2030/resource/city/Agadir> ;
     mt:source "https://www.wikidata.org/wiki/Q1579227"^^xsd:anyURI ;
-    schema1:description "bâtiment en Afrique"@fr ;
-    schema1:geo <http://example.org/morocco2030/resource/geo/Q1579227> ;
-    owl:sameAs wd:Q1579227 .
+    schema:description "bâtiment en Afrique"@fr ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q1579227> ;
+    schema:name "stade Adrar"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q1579227> ;
+    owl:sameAs wd:Q1579227 ;
+    dt:hasDescription <http://example.org/morocco2030/resource/description/Q1579227> ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q1579227> .
 
-<http://example.org/morocco2030/resource/stadium/StadeAlInbiaate-Q2162256> a mt:Stadium ;
+<http://example.org/morocco2030/resource/stadium/StadeAlInbiaate> a mt:Stadium ;
     rdfs:label "stade Al Inbiâate"@fr ;
-    mt:collectedOn "2026-12-01T07:52:36+00:00"^^xsd:dateTime ;
+    mt:collectedOn "2026-12-06T02:51:27+00:00"^^xsd:dateTime ;
     mt:fromDataset voc:Wikidata ;
     mt:locatedIn <http://example.org/morocco2030/resource/city/Agadir> ;
     mt:source "https://www.wikidata.org/wiki/Q2162256"^^xsd:anyURI ;
-    schema1:description "bâtiment en Afrique"@fr ;
-    schema1:geo <http://example.org/morocco2030/resource/geo/Q2162256> ;
-    owl:sameAs wd:Q2162256 .
+    schema:description "bâtiment en Afrique"@fr ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q2162256> ;
+    schema:name "stade Al Inbiâate"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q2162256> ;
+    owl:sameAs wd:Q2162256 ;
+    dt:hasDescription <http://example.org/morocco2030/resource/description/Q2162256> ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q2162256> .
 
-<http://example.org/morocco2030/resource/geo/Q12238590> a schema1:GeoCoordinates ;
-    schema1:latitude 30.416055 ;
-    schema1:longitude -9.596989 .
+<http://example.org/morocco2030/resource/address/Q12238590> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Agadir"@fr .
 
-<http://example.org/morocco2030/resource/geo/Q1579227> a schema1:GeoCoordinates ;
-    schema1:latitude 30.427213888 ;
-    schema1:longitude -9.540425 .
+<http://example.org/morocco2030/resource/address/Q1579227> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Agadir"@fr .
 
-<http://example.org/morocco2030/resource/geo/Q2162256> a schema1:GeoCoordinates ;
-    schema1:latitude 30.41497 ;
-    schema1:longitude -9.5956 .
+<http://example.org/morocco2030/resource/address/Q2065708> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Agadir"@fr .
 
-<http://example.org/morocco2030/resource/geo/Q84995844> a schema1:GeoCoordinates ;
-    schema1:latitude 30.424814 ;
-    schema1:longitude -9.598428 .
+<http://example.org/morocco2030/resource/address/Q2162256> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Agadir"@fr .
+
+<http://example.org/morocco2030/resource/address/Q57703548> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Agadir"@fr .
+
+<http://example.org/morocco2030/resource/address/Q57703739> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Agadir"@fr .
+
+<http://example.org/morocco2030/resource/address/Q57703822> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Agadir"@fr .
+
+<http://example.org/morocco2030/resource/address/Q84995844> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Agadir"@fr .
+
+<http://example.org/morocco2030/resource/description/Q1579227> a dt:Description ;
+    dt:shortDescription "bâtiment en Afrique"@fr .
+
+<http://example.org/morocco2030/resource/description/Q2065708> a dt:Description ;
+    dt:shortDescription "site du patrimoine culturel marocain"@fr .
+
+<http://example.org/morocco2030/resource/description/Q2162256> a dt:Description ;
+    dt:shortDescription "bâtiment en Afrique"@fr .
+
+<http://example.org/morocco2030/resource/description/Q57703548> a dt:Description ;
+    dt:shortDescription "site du patrimoine culturel marocain"@fr .
+
+<http://example.org/morocco2030/resource/description/Q57703739> a dt:Description ;
+    dt:shortDescription "site du patrimoine culturel marocain"@fr .
+
+<http://example.org/morocco2030/resource/description/Q57703822> a dt:Description ;
+    dt:shortDescription "site du patrimoine culturel marocain"@fr .
+
+<http://example.org/morocco2030/resource/place/Q12238590> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q12238590> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q12238590> .
+
+<http://example.org/morocco2030/resource/place/Q1579227> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q1579227> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q1579227> .
+
+<http://example.org/morocco2030/resource/place/Q2065708> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q2065708> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q2065708> .
+
+<http://example.org/morocco2030/resource/place/Q2162256> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q2162256> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q2162256> .
+
+<http://example.org/morocco2030/resource/place/Q57703548> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q57703548> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q57703548> .
+
+<http://example.org/morocco2030/resource/place/Q57703739> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q57703739> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q57703739> .
+
+<http://example.org/morocco2030/resource/place/Q57703822> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q57703822> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q57703822> .
+
+<http://example.org/morocco2030/resource/place/Q84995844> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q84995844> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q84995844> .
+
+<http://example.org/morocco2030/resource/geo/Q12238590> a schema:GeoCoordinates ;
+    schema:latitude 30.416055 ;
+    schema:longitude -9.596989 .
+
+<http://example.org/morocco2030/resource/geo/Q1579227> a schema:GeoCoordinates ;
+    schema:latitude 30.427213888 ;
+    schema:longitude -9.540425 .
+
+<http://example.org/morocco2030/resource/geo/Q2065708> a schema:GeoCoordinates ;
+    schema:latitude 30.42944 ;
+    schema:longitude -9.62417 .
+
+<http://example.org/morocco2030/resource/geo/Q2162256> a schema:GeoCoordinates ;
+    schema:latitude 30.41497 ;
+    schema:longitude -9.5956 .
+
+<http://example.org/morocco2030/resource/geo/Q57703548> a schema:GeoCoordinates ;
+    schema:latitude 30.429829 ;
+    schema:longitude -9.635521 .
+
+<http://example.org/morocco2030/resource/geo/Q57703739> a schema:GeoCoordinates ;
+    schema:latitude 30.418627 ;
+    schema:longitude -9.5937 .
+
+<http://example.org/morocco2030/resource/geo/Q57703822> a schema:GeoCoordinates ;
+    schema:latitude 30.424241 ;
+    schema:longitude -9.597029 .
+
+<http://example.org/morocco2030/resource/geo/Q84995844> a schema:GeoCoordinates ;
+    schema:latitude 30.424814 ;
+    schema:longitude -9.598428 .
 
 <http://example.org/morocco2030/resource/city/Agadir> a mt:City ;
     rdfs:label "Agadir"@fr ;
-    mt:collectedOn "2026-12-01T07:52:36+00:00"^^xsd:dateTime ;
+    mt:collectedOn "2026-12-06T02:51:27+00:00"^^xsd:dateTime ;
     mt:source "https://www.wikidata.org/wiki/Q170525"^^xsd:anyURI ;
+    schema:name "Agadir"@fr ;
     owl:sameAs wd:Q170525 .
 

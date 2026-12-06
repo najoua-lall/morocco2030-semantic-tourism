@@ -1,0 +1,76 @@
+@prefix dt: <https://www.datatourisme.fr/ontology/core#> .
+@prefix mt: <http://example.org/morocco2030/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <http://schema.org/> .
+@prefix voc: <http://example.org/morocco2030/vocab/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/morocco2030/resource/site/MedinaDeTaroudant> a mt:HeritageSite ;
+    rdfs:label "Médina de Taroudant"@fr ;
+    mt:collectedOn "2026-12-06T02:50:23+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Taroudant> ;
+    mt:source "https://www.wikidata.org/wiki/Q58976303"^^xsd:anyURI ;
+    schema:description "site du patrimoine culturel marocain"@fr ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q58976303> ;
+    schema:name "Médina de Taroudant"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q58976303> ;
+    owl:sameAs wd:Q58976303 ;
+    dt:hasDescription <http://example.org/morocco2030/resource/description/Q58976303> ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q58976303> .
+
+<http://example.org/morocco2030/resource/site/RempartsEntourantLeCentreDeTaroudant> a mt:HeritageSite ;
+    rdfs:label "Remparts entourant le centre de Taroudant"@fr ;
+    mt:collectedOn "2026-12-06T02:50:23+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Taroudant> ;
+    mt:source "https://www.wikidata.org/wiki/Q58330257"^^xsd:anyURI ;
+    schema:description "site du patrimoine culturel marocain"@fr ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q58330257> ;
+    schema:name "Remparts entourant le centre de Taroudant"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q58330257> ;
+    owl:sameAs wd:Q58330257 ;
+    dt:hasDescription <http://example.org/morocco2030/resource/description/Q58330257> ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q58330257> .
+
+<http://example.org/morocco2030/resource/address/Q58330257> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Taroudant"@fr .
+
+<http://example.org/morocco2030/resource/address/Q58976303> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Taroudant"@fr .
+
+<http://example.org/morocco2030/resource/description/Q58330257> a dt:Description ;
+    dt:shortDescription "site du patrimoine culturel marocain"@fr .
+
+<http://example.org/morocco2030/resource/description/Q58976303> a dt:Description ;
+    dt:shortDescription "site du patrimoine culturel marocain"@fr .
+
+<http://example.org/morocco2030/resource/place/Q58330257> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q58330257> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q58330257> .
+
+<http://example.org/morocco2030/resource/place/Q58976303> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q58976303> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q58976303> .
+
+<http://example.org/morocco2030/resource/city/Taroudant> a mt:City ;
+    rdfs:label "Taroudant"@fr ;
+    mt:collectedOn "2026-12-06T02:50:23+00:00"^^xsd:dateTime ;
+    mt:source "https://www.wikidata.org/wiki/Q762727"^^xsd:anyURI ;
+    schema:name "Taroudant"@fr ;
+    owl:sameAs wd:Q762727 .
+
+<http://example.org/morocco2030/resource/geo/Q58330257> a schema:GeoCoordinates ;
+    schema:latitude 30.4713 ;
+    schema:longitude -8.871387 .
+
+<http://example.org/morocco2030/resource/geo/Q58976303> a schema:GeoCoordinates ;
+    schema:latitude 30.474758 ;
+    schema:longitude -8.881217 .
+

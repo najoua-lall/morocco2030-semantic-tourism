@@ -1,121 +1,821 @@
+@prefix dt: <https://www.datatourisme.fr/ontology/core#> .
 @prefix mt: <http://example.org/morocco2030/ontology#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema1: <http://schema.org/> .
+@prefix schema: <http://schema.org/> .
 @prefix voc: <http://example.org/morocco2030/vocab/> .
 @prefix wd: <http://www.wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<http://example.org/morocco2030/resource/monument/CimetriereChretienDeTetouan-Q107286527> a mt:Monument ;
+<http://example.org/morocco2030/resource/monument/CimetriereChretienDeTetouan> a mt:Monument ;
     rdfs:label "Cimetriére Chrétien de Tétouan"@fr ;
-    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
     mt:fromDataset voc:Wikidata ;
     mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
     mt:source "https://www.wikidata.org/wiki/Q107286527"^^xsd:anyURI ;
-    schema1:geo <http://example.org/morocco2030/resource/geo/Q107286527> ;
-    owl:sameAs wd:Q107286527 .
+    schema:geo <http://example.org/morocco2030/resource/geo/Q107286527> ;
+    schema:name "Cimetriére Chrétien de Tétouan"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q107286527> ;
+    owl:sameAs wd:Q107286527 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q107286527> .
 
-<http://example.org/morocco2030/resource/monument/MausoleeDeSidiAliElMandri-Q136676482> a mt:Monument ;
+<http://example.org/morocco2030/resource/monument/MausoleeDeSidiAliElMandri> a mt:Monument ;
     rdfs:label "Mausolée de Sidi Ali El Mandri"@fr ;
-    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
     mt:fromDataset voc:Wikidata ;
     mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
     mt:source "https://www.wikidata.org/wiki/Q136676482"^^xsd:anyURI ;
-    schema1:geo <http://example.org/morocco2030/resource/geo/Q136676482> ;
-    owl:sameAs wd:Q136676482 .
+    schema:geo <http://example.org/morocco2030/resource/geo/Q136676482> ;
+    schema:name "Mausolée de Sidi Ali El Mandri"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q136676482> ;
+    owl:sameAs wd:Q136676482 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q136676482> .
 
-<http://example.org/morocco2030/resource/museum/CentreDArtModerneDeTetouan-Q51123550> a mt:Museum ;
+<http://example.org/morocco2030/resource/monument/MausoleumOfSidiAbdelkaderTabbin> a mt:Monument ;
+    rdfs:label "Mausoleum of Sidi Abdelkader Tabbin"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q131169701"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q131169701> ;
+    schema:name "Mausoleum of Sidi Abdelkader Tabbin"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q131169701> ;
+    owl:sameAs wd:Q131169701 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q131169701> .
+
+<http://example.org/morocco2030/resource/monument/MausoleumOfSidiSaidi> a mt:Monument ;
+    rdfs:label "Mausoleum of Sidi Saidi"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q131170481"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q131170481> ;
+    schema:name "Mausoleum of Sidi Saidi"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q131170481> ;
+    owl:sameAs wd:Q131170481 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q131170481> .
+
+<http://example.org/morocco2030/resource/museum/CentreDArtModerneDeTetouan> a mt:Museum ;
     rdfs:label "Centre d'art moderne de Tétouan"@fr ;
-    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
     mt:fromDataset voc:Wikidata ;
     mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
     mt:source "https://www.wikidata.org/wiki/Q51123550"^^xsd:anyURI ;
-    schema1:geo <http://example.org/morocco2030/resource/geo/Q51123550> ;
-    owl:sameAs wd:Q51123550 .
+    schema:geo <http://example.org/morocco2030/resource/geo/Q51123550> ;
+    schema:name "Centre d'art moderne de Tétouan"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q51123550> ;
+    owl:sameAs wd:Q51123550 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q51123550> .
 
-<http://example.org/morocco2030/resource/museum/MedersaLoukach-Q103843205> a mt:Museum ;
+<http://example.org/morocco2030/resource/museum/MedersaLoukach> a mt:Museum ;
     rdfs:label "Medersa Loukach"@fr ;
-    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
     mt:fromDataset voc:Wikidata ;
     mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
     mt:source "https://www.wikidata.org/wiki/Q103843205"^^xsd:anyURI ;
-    schema1:geo <http://example.org/morocco2030/resource/geo/Q103843205> ;
-    owl:sameAs wd:Q103843205 .
+    schema:geo <http://example.org/morocco2030/resource/geo/Q103843205> ;
+    schema:name "Medersa Loukach"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q103843205> ;
+    owl:sameAs wd:Q103843205 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q103843205> .
 
-<http://example.org/morocco2030/resource/museum/MuseeArcheologiqueDeTetouan-Q16335733> a mt:Museum ;
+<http://example.org/morocco2030/resource/museum/MuseeArcheologiqueDeTetouan> a mt:Museum ;
     rdfs:label "musée Archéologique de Tétouan"@fr ;
-    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
     mt:fromDataset voc:Wikidata ;
     mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
     mt:source "https://www.wikidata.org/wiki/Q16335733"^^xsd:anyURI ;
-    schema1:geo <http://example.org/morocco2030/resource/geo/Q16335733> ;
-    owl:sameAs wd:Q16335733 .
+    schema:geo <http://example.org/morocco2030/resource/geo/Q16335733> ;
+    schema:name "musée Archéologique de Tétouan"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q16335733> ;
+    owl:sameAs wd:Q16335733 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q16335733> .
 
-<http://example.org/morocco2030/resource/museum/MuseeBabElOqla-Q64956001> a mt:Museum ;
+<http://example.org/morocco2030/resource/museum/MuseeBabElOqla> a mt:Museum ;
     rdfs:label "musée Bab el Oqla"@fr ;
-    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
     mt:fromDataset voc:Wikidata ;
     mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
     mt:source "https://www.wikidata.org/wiki/Q64956001"^^xsd:anyURI ;
-    schema1:description "musée d'ethnographie à Tétouan"@fr ;
-    schema1:geo <http://example.org/morocco2030/resource/geo/Q64956001> ;
-    owl:sameAs wd:Q64956001 .
+    schema:description "musée d'ethnographie à Tétouan"@fr ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q64956001> ;
+    schema:name "musée Bab el Oqla"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q64956001> ;
+    owl:sameAs wd:Q64956001 ;
+    dt:hasDescription <http://example.org/morocco2030/resource/description/Q64956001> ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q64956001> .
 
-<http://example.org/morocco2030/resource/stadium/StadeSaniatRmel-Q1144931> a mt:Stadium ;
+<http://example.org/morocco2030/resource/site/BabElOkla> a mt:HeritageSite ;
+    rdfs:label "Bab El Okla"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q60331336"^^xsd:anyURI ;
+    schema:description "Patrimoine Culturel du Maroc"@fr ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q60331336> ;
+    schema:name "Bab El Okla"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q60331336> ;
+    owl:sameAs wd:Q60331336 ;
+    dt:hasDescription <http://example.org/morocco2030/resource/description/Q60331336> ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q60331336> .
+
+<http://example.org/morocco2030/resource/site/BabJiaf> a mt:HeritageSite ;
+    rdfs:label "Bab Jiaf"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q58897223"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q58897223> ;
+    schema:name "Bab Jiaf"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q58897223> ;
+    owl:sameAs wd:Q58897223 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q58897223> .
+
+<http://example.org/morocco2030/resource/site/BabNouader> a mt:HeritageSite ;
+    rdfs:label "Bab Nouader"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q92119069"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92119069> ;
+    schema:name "Bab Nouader"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q92119069> ;
+    owl:sameAs wd:Q92119069 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q92119069> .
+
+<http://example.org/morocco2030/resource/site/BabRemouz> a mt:HeritageSite ;
+    rdfs:label "Bab Remouz"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q92119075"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92119075> ;
+    schema:name "Bab Remouz"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q92119075> ;
+    owl:sameAs wd:Q92119075 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q92119075> .
+
+<http://example.org/morocco2030/resource/site/BabSaida> a mt:HeritageSite ;
+    rdfs:label "Bab Saïda"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q58897259"^^xsd:anyURI ;
+    schema:description "site du patrimoine culturel marocain"@fr ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q58897259> ;
+    schema:name "Bab Saïda"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q58897259> ;
+    owl:sameAs wd:Q58897259 ;
+    dt:hasDescription <http://example.org/morocco2030/resource/description/Q58897259> ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q58897259> .
+
+<http://example.org/morocco2030/resource/site/BabTout> a mt:HeritageSite ;
+    rdfs:label "Bab Tout"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q92119072"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92119072> ;
+    schema:name "Bab Tout"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q92119072> ;
+    owl:sameAs wd:Q92119072 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q92119072> .
+
+<http://example.org/morocco2030/resource/site/DarAbdelkhaleqTorres> a mt:HeritageSite ;
+    rdfs:label "Dar Abdelkhaleq Torres"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q92118747"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118747> ;
+    schema:name "Dar Abdelkhaleq Torres"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q92118747> ;
+    owl:sameAs wd:Q92118747 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q92118747> .
+
+<http://example.org/morocco2030/resource/site/DarAlMandri> a mt:HeritageSite ;
+    rdfs:label "Dar Al Mandri"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q92118732"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118732> ;
+    schema:name "Dar Al Mandri"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q92118732> ;
+    owl:sameAs wd:Q92118732 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q92118732> .
+
+<http://example.org/morocco2030/resource/site/DarAragon> a mt:HeritageSite ;
+    rdfs:label "Dar Aragon"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q92119053"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92119053> ;
+    schema:name "Dar Aragon"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q92119053> ;
+    owl:sameAs wd:Q92119053 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q92119053> .
+
+<http://example.org/morocco2030/resource/site/DarBenNaim> a mt:HeritageSite ;
+    rdfs:label "Dar Ben Naim"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q92118527"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118527> ;
+    schema:name "Dar Ben Naim"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q92118527> ;
+    owl:sameAs wd:Q92118527 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q92118527> .
+
+<http://example.org/morocco2030/resource/site/DarSellamElHaj> a mt:HeritageSite ;
+    rdfs:label "Dar Sellam El Haj"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q92118745"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118745> ;
+    schema:name "Dar Sellam El Haj"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q92118745> ;
+    owl:sameAs wd:Q92118745 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q92118745> .
+
+<http://example.org/morocco2030/resource/site/DarSkirej> a mt:HeritageSite ;
+    rdfs:label "Dar Skirej"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q92118529"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118529> ;
+    schema:name "Dar Skirej"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q92118529> ;
+    owl:sameAs wd:Q92118529 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q92118529> .
+
+<http://example.org/morocco2030/resource/site/FondoukLebbadi> a mt:HeritageSite ;
+    rdfs:label "Fondouk Lebbadi"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q92118508"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118508> ;
+    schema:name "Fondouk Lebbadi"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q92118508> ;
+    owl:sameAs wd:Q92118508 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q92118508> .
+
+<http://example.org/morocco2030/resource/site/HammamAlMandri> a mt:HeritageSite ;
+    rdfs:label "Hammam Al-Mandri"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q92118511"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118511> ;
+    schema:name "Hammam Al-Mandri"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q92118511> ;
+    owl:sameAs wd:Q92118511 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q92118511> .
+
+<http://example.org/morocco2030/resource/site/LaGrandeMosqueeDeTetouan> a mt:HeritageSite ;
+    rdfs:label "La Grande Mosquée de Tetouan"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q30082432"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q30082432> ;
+    schema:name "La Grande Mosquée de Tetouan"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q30082432> ;
+    owl:sameAs wd:Q30082432 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q30082432> .
+
+<http://example.org/morocco2030/resource/site/MaisonDesGouverneursNaqsis> a mt:HeritageSite ;
+    rdfs:label "maison des gouverneurs Naqsis"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q92119057"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92119057> ;
+    schema:name "maison des gouverneurs Naqsis"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q92119057> ;
+    owl:sameAs wd:Q92119057 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q92119057> .
+
+<http://example.org/morocco2030/resource/site/Medina> a mt:HeritageSite ;
+    rdfs:label "Médina"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q3847588"^^xsd:anyURI ;
+    schema:description "vieille ville de Tétouan (Maroc)"@fr ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q3847588> ;
+    schema:name "Médina"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q3847588> ;
+    owl:sameAs wd:Q3847588 ;
+    dt:hasDescription <http://example.org/morocco2030/resource/description/Q3847588> ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q3847588> .
+
+<http://example.org/morocco2030/resource/site/MosqueeAlKasbah> a mt:HeritageSite ;
+    rdfs:label "mosquée Al Kasbah"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q92118496"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118496> ;
+    schema:name "mosquée Al Kasbah"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q92118496> ;
+    owl:sameAs wd:Q92118496 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q92118496> .
+
+<http://example.org/morocco2030/resource/site/MosqueeEtMedersaLucas> a mt:HeritageSite ;
+    rdfs:label "mosquée et médersa Lucas"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q92118504"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118504> ;
+    schema:name "mosquée et médersa Lucas"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q92118504> ;
+    owl:sameAs wd:Q92118504 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q92118504> .
+
+<http://example.org/morocco2030/resource/site/MosqueeRabta> a mt:HeritageSite ;
+    rdfs:label "mosquée Rabta"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q92118500"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118500> ;
+    schema:name "mosquée Rabta"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q92118500> ;
+    owl:sameAs wd:Q92118500 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q92118500> .
+
+<http://example.org/morocco2030/resource/site/ZaouiaHarrakia> a mt:HeritageSite ;
+    rdfs:label "Zaouïa Harrakia"@fr ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
+    mt:source "https://www.wikidata.org/wiki/Q92118518"^^xsd:anyURI ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118518> ;
+    schema:name "Zaouïa Harrakia"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q92118518> ;
+    owl:sameAs wd:Q92118518 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q92118518> .
+
+<http://example.org/morocco2030/resource/stadium/StadeSaniatRmel> a mt:Stadium ;
     rdfs:label "stade Saniat-Rmel"@fr ;
-    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
     mt:fromDataset voc:Wikidata ;
     mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
     mt:source "https://www.wikidata.org/wiki/Q1144931"^^xsd:anyURI ;
-    schema1:description "bâtiment en Afrique"@fr ;
-    schema1:geo <http://example.org/morocco2030/resource/geo/Q1144931> ;
-    owl:sameAs wd:Q1144931 .
+    schema:description "bâtiment en Afrique"@fr ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q1144931> ;
+    schema:name "stade Saniat-Rmel"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q1144931> ;
+    owl:sameAs wd:Q1144931 ;
+    dt:hasDescription <http://example.org/morocco2030/resource/description/Q1144931> ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q1144931> .
 
-<http://example.org/morocco2030/resource/stadium/StadeTetouan-Q28269730> a mt:Stadium ;
+<http://example.org/morocco2030/resource/stadium/StadeTetouan> a mt:Stadium ;
     rdfs:label "stade Tétouan"@fr ;
-    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
     mt:fromDataset voc:Wikidata ;
     mt:locatedIn <http://example.org/morocco2030/resource/city/Tetouan> ;
     mt:source "https://www.wikidata.org/wiki/Q28269730"^^xsd:anyURI ;
-    schema1:description "bâtiment au Maroc"@fr ;
-    schema1:geo <http://example.org/morocco2030/resource/geo/Q28269730> ;
-    owl:sameAs wd:Q28269730 .
+    schema:description "bâtiment au Maroc"@fr ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q28269730> ;
+    schema:name "stade Tétouan"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q28269730> ;
+    owl:sameAs wd:Q28269730 ;
+    dt:hasDescription <http://example.org/morocco2030/resource/description/Q28269730> ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q28269730> .
 
-<http://example.org/morocco2030/resource/geo/Q103843205> a schema1:GeoCoordinates ;
-    schema1:latitude 35.57145 ;
-    schema1:longitude -5.367656 .
+<http://example.org/morocco2030/resource/address/Q103843205> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
 
-<http://example.org/morocco2030/resource/geo/Q107286527> a schema1:GeoCoordinates ;
-    schema1:latitude 35.575028 ;
-    schema1:longitude -5.377219 .
+<http://example.org/morocco2030/resource/address/Q107286527> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
 
-<http://example.org/morocco2030/resource/geo/Q1144931> a schema1:GeoCoordinates ;
-    schema1:latitude 35.5725 ;
-    schema1:longitude -5.348611 .
+<http://example.org/morocco2030/resource/address/Q1144931> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
 
-<http://example.org/morocco2030/resource/geo/Q136676482> a schema1:GeoCoordinates ;
-    schema1:latitude 35.573983333 ;
-    schema1:longitude -5.367994444 .
+<http://example.org/morocco2030/resource/address/Q131169701> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
 
-<http://example.org/morocco2030/resource/geo/Q16335733> a schema1:GeoCoordinates ;
-    schema1:latitude 35.57069444 ;
-    schema1:longitude -5.37069444 .
+<http://example.org/morocco2030/resource/address/Q131170481> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
 
-<http://example.org/morocco2030/resource/geo/Q28269730> a schema1:GeoCoordinates ;
-    schema1:latitude 35.6454746 ;
-    schema1:longitude -5.3343773 .
+<http://example.org/morocco2030/resource/address/Q136676482> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
 
-<http://example.org/morocco2030/resource/geo/Q51123550> a schema1:GeoCoordinates ;
-    schema1:latitude 35.566409 ;
-    schema1:longitude -5.366957 .
+<http://example.org/morocco2030/resource/address/Q16335733> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
 
-<http://example.org/morocco2030/resource/geo/Q64956001> a schema1:GeoCoordinates ;
-    schema1:latitude 35.570297281 ;
-    schema1:longitude -5.363957233 .
+<http://example.org/morocco2030/resource/address/Q28269730> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q30082432> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q3847588> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q51123550> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q58897223> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q58897259> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q60331336> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q64956001> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q92118496> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q92118500> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q92118504> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q92118508> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q92118511> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q92118518> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q92118527> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q92118529> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q92118732> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q92118745> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q92118747> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q92119053> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q92119057> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q92119069> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q92119072> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/address/Q92119075> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/description/Q1144931> a dt:Description ;
+    dt:shortDescription "bâtiment en Afrique"@fr .
+
+<http://example.org/morocco2030/resource/description/Q28269730> a dt:Description ;
+    dt:shortDescription "bâtiment au Maroc"@fr .
+
+<http://example.org/morocco2030/resource/description/Q3847588> a dt:Description ;
+    dt:shortDescription "vieille ville de Tétouan (Maroc)"@fr .
+
+<http://example.org/morocco2030/resource/description/Q58897259> a dt:Description ;
+    dt:shortDescription "site du patrimoine culturel marocain"@fr .
+
+<http://example.org/morocco2030/resource/description/Q60331336> a dt:Description ;
+    dt:shortDescription "Patrimoine Culturel du Maroc"@fr .
+
+<http://example.org/morocco2030/resource/description/Q64956001> a dt:Description ;
+    dt:shortDescription "musée d'ethnographie à Tétouan"@fr .
+
+<http://example.org/morocco2030/resource/place/Q103843205> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q103843205> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q103843205> .
+
+<http://example.org/morocco2030/resource/place/Q107286527> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q107286527> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q107286527> .
+
+<http://example.org/morocco2030/resource/place/Q1144931> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q1144931> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q1144931> .
+
+<http://example.org/morocco2030/resource/place/Q131169701> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q131169701> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q131169701> .
+
+<http://example.org/morocco2030/resource/place/Q131170481> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q131170481> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q131170481> .
+
+<http://example.org/morocco2030/resource/place/Q136676482> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q136676482> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q136676482> .
+
+<http://example.org/morocco2030/resource/place/Q16335733> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q16335733> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q16335733> .
+
+<http://example.org/morocco2030/resource/place/Q28269730> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q28269730> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q28269730> .
+
+<http://example.org/morocco2030/resource/place/Q30082432> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q30082432> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q30082432> .
+
+<http://example.org/morocco2030/resource/place/Q3847588> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q3847588> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q3847588> .
+
+<http://example.org/morocco2030/resource/place/Q51123550> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q51123550> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q51123550> .
+
+<http://example.org/morocco2030/resource/place/Q58897223> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q58897223> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q58897223> .
+
+<http://example.org/morocco2030/resource/place/Q58897259> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q58897259> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q58897259> .
+
+<http://example.org/morocco2030/resource/place/Q60331336> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q60331336> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q60331336> .
+
+<http://example.org/morocco2030/resource/place/Q64956001> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q64956001> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q64956001> .
+
+<http://example.org/morocco2030/resource/place/Q92118496> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q92118496> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118496> .
+
+<http://example.org/morocco2030/resource/place/Q92118500> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q92118500> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118500> .
+
+<http://example.org/morocco2030/resource/place/Q92118504> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q92118504> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118504> .
+
+<http://example.org/morocco2030/resource/place/Q92118508> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q92118508> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118508> .
+
+<http://example.org/morocco2030/resource/place/Q92118511> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q92118511> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118511> .
+
+<http://example.org/morocco2030/resource/place/Q92118518> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q92118518> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118518> .
+
+<http://example.org/morocco2030/resource/place/Q92118527> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q92118527> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118527> .
+
+<http://example.org/morocco2030/resource/place/Q92118529> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q92118529> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118529> .
+
+<http://example.org/morocco2030/resource/place/Q92118732> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q92118732> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118732> .
+
+<http://example.org/morocco2030/resource/place/Q92118745> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q92118745> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118745> .
+
+<http://example.org/morocco2030/resource/place/Q92118747> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q92118747> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92118747> .
+
+<http://example.org/morocco2030/resource/place/Q92119053> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q92119053> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92119053> .
+
+<http://example.org/morocco2030/resource/place/Q92119057> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q92119057> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92119057> .
+
+<http://example.org/morocco2030/resource/place/Q92119069> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q92119069> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92119069> .
+
+<http://example.org/morocco2030/resource/place/Q92119072> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q92119072> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92119072> .
+
+<http://example.org/morocco2030/resource/place/Q92119075> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q92119075> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q92119075> .
+
+<http://example.org/morocco2030/resource/geo/Q103843205> a schema:GeoCoordinates ;
+    schema:latitude 35.57145 ;
+    schema:longitude -5.367656 .
+
+<http://example.org/morocco2030/resource/geo/Q107286527> a schema:GeoCoordinates ;
+    schema:latitude 35.575028 ;
+    schema:longitude -5.377219 .
+
+<http://example.org/morocco2030/resource/geo/Q1144931> a schema:GeoCoordinates ;
+    schema:latitude 35.5725 ;
+    schema:longitude -5.348611 .
+
+<http://example.org/morocco2030/resource/geo/Q131169701> a schema:GeoCoordinates ;
+    schema:latitude 35.568495226 ;
+    schema:longitude -5.364667717 .
+
+<http://example.org/morocco2030/resource/geo/Q131170481> a schema:GeoCoordinates ;
+    schema:latitude 35.572980167 ;
+    schema:longitude -5.363957644 .
+
+<http://example.org/morocco2030/resource/geo/Q136676482> a schema:GeoCoordinates ;
+    schema:latitude 35.573983333 ;
+    schema:longitude -5.367994444 .
+
+<http://example.org/morocco2030/resource/geo/Q16335733> a schema:GeoCoordinates ;
+    schema:latitude 35.57069444 ;
+    schema:longitude -5.37069444 .
+
+<http://example.org/morocco2030/resource/geo/Q28269730> a schema:GeoCoordinates ;
+    schema:latitude 35.6454746 ;
+    schema:longitude -5.3343773 .
+
+<http://example.org/morocco2030/resource/geo/Q30082432> a schema:GeoCoordinates ;
+    schema:latitude 35.571954411 ;
+    schema:longitude -5.365335355 .
+
+<http://example.org/morocco2030/resource/geo/Q3847588> a schema:GeoCoordinates ;
+    schema:latitude 35.5710625 ;
+    schema:longitude -5.3664659 .
+
+<http://example.org/morocco2030/resource/geo/Q51123550> a schema:GeoCoordinates ;
+    schema:latitude 35.566409 ;
+    schema:longitude -5.366957 .
+
+<http://example.org/morocco2030/resource/geo/Q58897223> a schema:GeoCoordinates ;
+    schema:latitude 35.573799 ;
+    schema:longitude -5.365233 .
+
+<http://example.org/morocco2030/resource/geo/Q58897259> a schema:GeoCoordinates ;
+    schema:latitude 35.573232398 ;
+    schema:longitude -5.363343163 .
+
+<http://example.org/morocco2030/resource/geo/Q60331336> a schema:GeoCoordinates ;
+    schema:latitude 35.570578 ;
+    schema:longitude -5.363517 .
+
+<http://example.org/morocco2030/resource/geo/Q64956001> a schema:GeoCoordinates ;
+    schema:latitude 35.570297281 ;
+    schema:longitude -5.363957233 .
+
+<http://example.org/morocco2030/resource/geo/Q92118496> a schema:GeoCoordinates ;
+    schema:latitude 35.571227621 ;
+    schema:longitude -5.367199264 .
+
+<http://example.org/morocco2030/resource/geo/Q92118500> a schema:GeoCoordinates ;
+    schema:latitude 35.572589813 ;
+    schema:longitude -5.36684884 .
+
+<http://example.org/morocco2030/resource/geo/Q92118504> a schema:GeoCoordinates ;
+    schema:latitude 35.571563884 ;
+    schema:longitude -5.36797805 .
+
+<http://example.org/morocco2030/resource/geo/Q92118508> a schema:GeoCoordinates ;
+    schema:latitude 35.57128492 ;
+    schema:longitude -5.365859991 .
+
+<http://example.org/morocco2030/resource/geo/Q92118511> a schema:GeoCoordinates ;
+    schema:latitude 35.571956236 ;
+    schema:longitude -5.366830676 .
+
+<http://example.org/morocco2030/resource/geo/Q92118518> a schema:GeoCoordinates ;
+    schema:latitude 35.573272 ;
+    schema:longitude -5.368155 .
+
+<http://example.org/morocco2030/resource/geo/Q92118527> a schema:GeoCoordinates ;
+    schema:latitude 35.571909328 ;
+    schema:longitude -5.368460792 .
+
+<http://example.org/morocco2030/resource/geo/Q92118529> a schema:GeoCoordinates ;
+    schema:latitude 35.571913691 ;
+    schema:longitude -5.368364232 .
+
+<http://example.org/morocco2030/resource/geo/Q92118732> a schema:GeoCoordinates ;
+    schema:latitude 35.571100971 ;
+    schema:longitude -5.366937279 .
+
+<http://example.org/morocco2030/resource/geo/Q92118745> a schema:GeoCoordinates ;
+    schema:latitude 35.571788664 ;
+    schema:longitude -5.364548106 .
+
+<http://example.org/morocco2030/resource/geo/Q92118747> a schema:GeoCoordinates ;
+    schema:latitude 35.571572206 ;
+    schema:longitude -5.369531063 .
+
+<http://example.org/morocco2030/resource/geo/Q92119053> a schema:GeoCoordinates ;
+    schema:latitude 35.5728 ;
+    schema:longitude -5.3675 .
+
+<http://example.org/morocco2030/resource/geo/Q92119057> a schema:GeoCoordinates ;
+    schema:latitude 35.571791 ;
+    schema:longitude -5.36867 .
+
+<http://example.org/morocco2030/resource/geo/Q92119069> a schema:GeoCoordinates ;
+    schema:latitude 35.573056 ;
+    schema:longitude -5.375174 .
+
+<http://example.org/morocco2030/resource/geo/Q92119072> a schema:GeoCoordinates ;
+    schema:latitude 35.571427 ;
+    schema:longitude -5.372029 .
+
+<http://example.org/morocco2030/resource/geo/Q92119075> a schema:GeoCoordinates ;
+    schema:latitude 35.567597 ;
+    schema:longitude -5.367022 .
 
 <http://example.org/morocco2030/resource/city/Tetouan> a mt:City ;
     rdfs:label "Tétouan"@fr ;
-    mt:collectedOn "2026-12-01T07:53:11+00:00"^^xsd:dateTime ;
+    mt:collectedOn "2026-12-06T02:50:35+00:00"^^xsd:dateTime ;
     mt:source "https://www.wikidata.org/wiki/Q185157"^^xsd:anyURI ;
+    schema:name "Tétouan"@fr ;
     owl:sameAs wd:Q185157 .
 

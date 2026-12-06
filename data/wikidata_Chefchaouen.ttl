@@ -1,27 +1,101 @@
+@prefix dt: <https://www.datatourisme.fr/ontology/core#> .
 @prefix mt: <http://example.org/morocco2030/ontology#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema1: <http://schema.org/> .
+@prefix schema: <http://schema.org/> .
 @prefix voc: <http://example.org/morocco2030/vocab/> .
 @prefix wd: <http://www.wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<http://example.org/morocco2030/resource/museum/MuseeEthnographiqueDeChefchaouen-Q12238653> a mt:Museum ;
+<http://example.org/morocco2030/resource/museum/MuseeEthnographiqueDeChefchaouen> a mt:Museum ;
     rdfs:label "musée ethnographique de Chefchaouen"@fr ;
-    mt:collectedOn "2026-12-01T07:52:52+00:00"^^xsd:dateTime ;
+    mt:collectedOn "2026-12-06T02:51:15+00:00"^^xsd:dateTime ;
     mt:fromDataset voc:Wikidata ;
     mt:locatedIn <http://example.org/morocco2030/resource/city/Chefchaouen> ;
     mt:source "https://www.wikidata.org/wiki/Q12238653"^^xsd:anyURI ;
-    schema1:geo <http://example.org/morocco2030/resource/geo/Q12238653> ;
-    owl:sameAs wd:Q12238653 .
+    schema:geo <http://example.org/morocco2030/resource/geo/Q12238653> ;
+    schema:name "musée ethnographique de Chefchaouen"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q12238653> ;
+    owl:sameAs wd:Q12238653 ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q12238653> .
+
+<http://example.org/morocco2030/resource/site/EgliseDeChefchaouen> a mt:HeritageSite ;
+    rdfs:label "église de Chefchaouen"@fr ;
+    mt:collectedOn "2026-12-06T02:51:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Chefchaouen> ;
+    mt:source "https://www.wikidata.org/wiki/Q58973821"^^xsd:anyURI ;
+    schema:description "site du patrimoine culturel marocain"@fr ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q58973821> ;
+    schema:name "église de Chefchaouen"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q58973821> ;
+    owl:sameAs wd:Q58973821 ;
+    dt:hasDescription <http://example.org/morocco2030/resource/description/Q58973821> ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q58973821> .
+
+<http://example.org/morocco2030/resource/site/KasbahDeChefchaouen> a mt:HeritageSite ;
+    rdfs:label "Kasbah de Chefchaouen"@fr ;
+    mt:collectedOn "2026-12-06T02:51:15+00:00"^^xsd:dateTime ;
+    mt:fromDataset voc:Wikidata ;
+    mt:locatedIn <http://example.org/morocco2030/resource/city/Chefchaouen> ;
+    mt:source "https://www.wikidata.org/wiki/Q58975694"^^xsd:anyURI ;
+    schema:description "site du patrimoine culturel marocain"@fr ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q58975694> ;
+    schema:name "Kasbah de Chefchaouen"@fr ;
+    schema:sameAs <https://www.wikidata.org/wiki/Q58975694> ;
+    owl:sameAs wd:Q58975694 ;
+    dt:hasDescription <http://example.org/morocco2030/resource/description/Q58975694> ;
+    dt:isLocatedAt <http://example.org/morocco2030/resource/place/Q58975694> .
+
+<http://example.org/morocco2030/resource/address/Q12238653> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Chefchaouen"@fr .
+
+<http://example.org/morocco2030/resource/address/Q58973821> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Chefchaouen"@fr .
+
+<http://example.org/morocco2030/resource/address/Q58975694> a schema:PostalAddress ;
+    schema:addressCountry "MA" ;
+    schema:addressLocality "Chefchaouen"@fr .
+
+<http://example.org/morocco2030/resource/description/Q58973821> a dt:Description ;
+    dt:shortDescription "site du patrimoine culturel marocain"@fr .
+
+<http://example.org/morocco2030/resource/description/Q58975694> a dt:Description ;
+    dt:shortDescription "site du patrimoine culturel marocain"@fr .
+
+<http://example.org/morocco2030/resource/place/Q12238653> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q12238653> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q12238653> .
+
+<http://example.org/morocco2030/resource/place/Q58973821> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q58973821> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q58973821> .
+
+<http://example.org/morocco2030/resource/place/Q58975694> a schema:Place,
+        dt:Place ;
+    schema:address <http://example.org/morocco2030/resource/address/Q58975694> ;
+    schema:geo <http://example.org/morocco2030/resource/geo/Q58975694> .
+
+<http://example.org/morocco2030/resource/geo/Q12238653> a schema:GeoCoordinates ;
+    schema:latitude 35.168824 ;
+    schema:longitude -5.261743 .
+
+<http://example.org/morocco2030/resource/geo/Q58973821> a schema:GeoCoordinates ;
+    schema:latitude 35.16936 ;
+    schema:longitude -5.268507 .
+
+<http://example.org/morocco2030/resource/geo/Q58975694> a schema:GeoCoordinates ;
+    schema:latitude 35.168672 ;
+    schema:longitude -5.261507 .
 
 <http://example.org/morocco2030/resource/city/Chefchaouen> a mt:City ;
     rdfs:label "Chefchaouen"@fr ;
-    mt:collectedOn "2026-12-01T07:52:52+00:00"^^xsd:dateTime ;
+    mt:collectedOn "2026-12-06T02:51:15+00:00"^^xsd:dateTime ;
     mt:source "https://www.wikidata.org/wiki/Q676778"^^xsd:anyURI ;
+    schema:name "Chefchaouen"@fr ;
     owl:sameAs wd:Q676778 .
-
-<http://example.org/morocco2030/resource/geo/Q12238653> a schema1:GeoCoordinates ;
-    schema1:latitude 35.168824 ;
-    schema1:longitude -5.261743 .
 
